@@ -7,5 +7,6 @@
     "activityBar.inactiveForeground": "#c084fc",
     // "statusBar.background": "#8b5cf6",
     "statusBar.foreground": "#ffffff"
-  }
+  },
+  "liveServer.settings.port": 5501
 }

@@ -1,0 +1,31 @@
+name: Đồng bộ tự động sang GitLab
+
+on:
+  push:
+    branches:
+      - main
+      - master # Đồng bộ khi push lên main hoặc master
+
+jobs:
+  gitlab-mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout mã nguồn
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # Tải toàn bộ lịch sử commit để đẩy sang GitLab đầy đủ
+
+      - name: Đẩy sang GitLab
+        env:
+          GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
+          # Thay đổi địa chỉ repo GitLab của bạn ở đây nếu khác đường dẫn dưới
+          GITLAB_REPO: gitlab.com/HuuDatLego/TranHuuDat2004-github-io.git
+        run: |
+          # 1. Thêm GitLab làm remote mới sử dụng Token bảo mật
+          git remote add gitlab https://oauth2:${GITLAB_TOKEN}@${GITLAB_REPO}
+          
+          # 2. Đẩy toàn bộ các nhánh từ GitHub sang GitLab
+          git push --force --prune gitlab "refs/remotes/origin/*:refs/heads/*"
+          
+          # 3. Đẩy toàn bộ các tags sang GitLab
+          git push --tags --force gitlab
