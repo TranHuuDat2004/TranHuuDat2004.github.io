@@ -1232,7 +1232,7 @@
 
     // ===== 3. LEFT FOREGROUND: LUSH FIDDLE-LEAF FIG PLANT =====
     const plant = new THREE.Group();
-    plant.position.set(-1.38, 0, -0.95);
+    plant.position.set(-1.85, 0, -1.72);
     scene.add(plant);
 
     mk(C(0.28, 0.22, 0.56, 20), M(0xd8d2c1), 0, 0.28, 0, plant, 28);
@@ -1637,57 +1637,59 @@
       note.rotation.z = rot;
     });
 
-    // Gallery Wall Frames above corkboard (Awards & Bauhaus print)
+    // Gallery Wall Frames above corkboard (Awards: Livestream YouTube frame + Certificate)
     const aw = G('awards', 2.35, 3.16, -2.46);
-    mk(B(0.46, 0.50, 0.04), frameOak, -0.22, -0.04, 0, aw, 20);
-    const bauhausTex = tex(240, 256, (g, w, h) => {
-      g.fillStyle = '#d6d0bf';
-      g.fillRect(0, 0, w, h);
-      g.fillStyle = '#f6f2e6';
-      g.fillRect(28, 28, w - 56, h - 56);
-      g.strokeStyle = '#3b372c';
-      g.lineWidth = 3;
-      g.strokeRect(28, 28, w - 56, h - 56);
-      g.fillStyle = '#b45a3c';
-      g.beginPath(); g.arc(102, 114, 42, 0, Math.PI * 2); g.fill(); g.stroke();
-      g.fillStyle = '#737d52';
-      g.fillRect(102, 116, 74, 72);
-      g.strokeRect(102, 116, 74, 72);
-    });
-    plane(0.38, 0.42, bauhausTex, -0.22, -0.04, 0.022, aw, false);
+    const texLoader = new THREE.TextureLoader();
 
-    mk(B(0.46, 0.66, 0.042), M(0x3a352f), 0.34, 0.03, 0, aw, 20);
-    const awardTex = tex(240, 330, (g, w, h) => {
-      g.fillStyle = '#cbc4b2';
-      g.fillRect(0, 0, w, h);
+    // Left Square Frame: White backing + YouTube logo + transparent livestream overlay frame
+    mk(B(0.42, 0.42, 0.014), M(0xffffff), -0.26, -0.02, 0.007, aw, null);
+    const ytFallback = tex(200, 140, (g, w, h) => {
+      g.fillStyle = '#ffffff'; g.fillRect(0, 0, w, h);
+      g.fillStyle = '#ff0000';
+      g.beginPath(); g.roundRect(24, 22, 152, 96, 22); g.fill();
+      g.fillStyle = '#ffffff';
+      g.beginPath(); g.moveTo(84, 48); g.lineTo(128, 70); g.lineTo(84, 92); g.closePath(); g.fill();
+    });
+    const ytPlane = plane(0.24, 0.17, ytFallback, -0.26, -0.02, 0.017, aw, false);
+    texLoader.load('assets/youtube.jpg', loaded => {
+      loaded.encoding = THREE.sRGBEncoding;
+      ytPlane.material.map = loaded;
+      ytPlane.material.needsUpdate = true;
+    });
+
+    const streamFrameMat = new THREE.MeshBasicMaterial({ transparent: true, alphaTest: 0.05 });
+    const streamFrame = new THREE.Mesh(new THREE.PlaneGeometry(0.56, 0.56), streamFrameMat);
+    streamFrame.position.set(-0.26, -0.02, 0.024);
+    aw.add(streamFrame);
+    texLoader.load('assets/khung-livestream-trong-suot.png', loaded => {
+      loaded.encoding = THREE.sRGBEncoding;
+      streamFrameMat.map = loaded;
+      streamFrameMat.needsUpdate = true;
+    });
+
+    // Right Vertical Frame: Larger Certificate frame (0.62 x 0.88)
+    mk(B(0.62, 0.88, 0.044), M(0x3a352f), 0.40, 0.06, 0, aw, 20);
+    mk(B(0.54, 0.80, 0.006), M(0xede8da), 0.40, 0.06, 0.022, aw, null);
+    const awardTex = tex(240, 340, (g, w, h) => {
       g.fillStyle = '#f6f2e6';
-      g.fillRect(28, 28, w - 56, h - 56);
-      g.strokeStyle = '#2d2923';
+      g.fillRect(0, 0, w, h);
+      g.strokeStyle = '#c49a3a';
       g.lineWidth = 4;
-      g.strokeRect(28, 28, w - 56, h - 56);
-      g.lineWidth = 3;
-      for (let i = 0; i < 6; i++) {
-        const ang = -Math.PI * 0.92 + i * 0.24;
-        g.beginPath();
-        g.moveTo(w - 34, h - 92);
-        g.lineTo(w - 34 + Math.cos(ang) * 145, h - 92 + Math.sin(ang) * 145);
-        g.stroke();
-      }
+      g.strokeRect(10, 10, w - 20, h - 20);
       g.fillStyle = '#252b22';
+      g.textAlign = 'center';
       g.font = '700 20px Plus Jakarta Sans, sans-serif';
-      g.fillText('TDTU IT', 44, 68);
-      g.font = '500 16px Plus Jakarta Sans, sans-serif';
+      g.fillText('Certificate', w / 2, h / 2 - 12);
+      g.font = '500 15px Plus Jakarta Sans, sans-serif';
       g.fillStyle = '#55693d';
-      g.fillText('Award · 2023', 44, 94);
+      g.fillText('Vibe Coding · TDTU', w / 2, h / 2 + 18);
     });
-    plane(0.38, 0.58, awardTex, 0.34, 0.03, 0.024, aw, false);
-
-    // Lower-right partial frame at edge of wall (matches reference right-edge continuation!)
-    mk(B(0.38, 0.66, 0.04), M(0x3a352f), 0.48, -1.28, 0, aw, 20);
-    plane(0.30, 0.56, tex(160, 280, (g, w, h) => {
-      g.fillStyle = '#d4cebd'; g.fillRect(0, 0, w, h);
-      g.fillStyle = '#8b9467'; g.fillRect(24, 24, w - 48, h - 48);
-    }), 0.48, -1.28, 0.022, aw, false);
+    const certPlane = plane(0.48, 0.68, awardTex, 0.40, 0.06, 0.028, aw, false);
+    texLoader.load('assets/certificate/TranHuuDat_VibeCoding.png', loaded => {
+      loaded.encoding = THREE.sRGBEncoding;
+      certPlane.material.map = loaded;
+      certPlane.material.needsUpdate = true;
+    });
 
     // ===== 6. INTERACTION, CAMERA GLIDE & NAVIGATION =====
     const pick = [];
