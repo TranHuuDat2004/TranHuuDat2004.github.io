@@ -11,16 +11,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --cream: #f6f3ea;
-      --paper: rgba(251, 249, 242, 0.96);
-      --ink: #252b22;
-      --ink-soft: #485042;
-      --ink-muted: #72796a;
-      --olive: #55693d;
-      --olive-dark: #3b4b29;
-      --olive-tint: #e7ede0;
-      --amber: #d9822b;
-      --line: #dad3c1;
+      --cream: #f3f5f8;
+      --paper: rgba(250, 251, 253, 0.96);
+      --ink: #232b36;
+      --ink-soft: #46515f;
+      --ink-muted: #6f7a88;
+      --olive: #5b7fa6;
+      --olive-dark: #3f5f86;
+      --olive-tint: #e3edf7;
+      --amber: #e48a6a;
+      --line: #d3dae3;
       --serif: 'Newsreader', Georgia, serif;
       --sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
       box-sizing: border-box;
@@ -34,7 +34,7 @@
       margin: 0;
       height: 100%;
       overflow: hidden;
-      background: #cfc7b4;
+      background: #c9d4e0;
       color: var(--ink);
       font-family: var(--sans);
       -webkit-font-smoothing: antialiased;
@@ -137,7 +137,7 @@
 
     nav button:hover {
       color: var(--ink);
-      background: rgba(85, 105, 61, 0.08);
+      background: rgba(91, 127, 166, 0.10);
     }
 
     nav button.on {
@@ -198,7 +198,7 @@
     }
 
     .cta-top:hover {
-      background: #4b5d35;
+      background: #4a6d95;
       transform: translateY(-1px);
     }
 
@@ -229,7 +229,7 @@
       font-size: clamp(2.0rem, 3.7vw, 3.35rem);
       line-height: 1.05;
       letter-spacing: -0.02em;
-      color: #253928;
+      color: #23344a;
       text-shadow: 0 1px 0 rgba(255, 255, 255, 0.45);
     }
 
@@ -237,7 +237,7 @@
       margin: 0.52rem 0 0;
       font-family: var(--serif);
       font-size: clamp(0.92rem, 1.32vw, 1.18rem);
-      color: #2e4330;
+      color: #2f4259;
     }
 
     .hero-bio {
@@ -245,7 +245,7 @@
       max-width: 465px;
       font-size: clamp(0.75rem, 0.86vw, 0.85rem);
       line-height: 1.56;
-      color: #324333;
+      color: #34455c;
     }
 
     .hero-actions {
@@ -260,8 +260,8 @@
       font: 600 0.81rem var(--sans);
       color: #fbfaf5;
       background: var(--olive);
-      border: 1.5px solid #354425;
-      box-shadow: 0 3px 0 #354425, 0 5px 12px rgba(38, 57, 40, 0.15);
+      border: 1.5px solid #36506f;
+      box-shadow: 0 3px 0 #36506f, 0 5px 12px rgba(38, 57, 40, 0.15);
       border-radius: 5px;
       padding: 0.56rem 1.18rem;
       cursor: pointer;
@@ -273,7 +273,7 @@
     }
 
     .btn-olive:hover {
-      background: #4b5e35;
+      background: #4a6d95;
       transform: translateY(-1px);
     }
 
@@ -282,7 +282,7 @@
       color: var(--ink);
       background: #fcfbf7;
       border: 1.5px solid #4a5043;
-      box-shadow: 0 3px 0 rgba(53, 68, 37, 0.16);
+      box-shadow: 0 3px 0 rgba(54, 80, 111, 0.16);
       border-radius: 5px;
       padding: 0.56rem 1.22rem;
       cursor: pointer;
@@ -342,7 +342,7 @@
       padding: 1.6rem 1.7rem;
       background: var(--paper);
       border: 1.5px solid #4a5043;
-      box-shadow: 0 12px 34px rgba(36, 38, 29, 0.18), 4px 4px 0 rgba(53, 68, 37, 0.16);
+      box-shadow: 0 12px 34px rgba(36, 38, 29, 0.18), 4px 4px 0 rgba(54, 80, 111, 0.16);
       border-radius: 10px;
       backdrop-filter: blur(10px);
       line-height: 1.6;
@@ -388,7 +388,7 @@
     }
 
     .close-panel:hover {
-      background: #eae4d3;
+      background: #e3ebf3;
       color: var(--ink);
     }
 
@@ -443,8 +443,8 @@
     }
 
     .chips span {
-      background: #f0ece0;
-      border: 1px solid #d2cbb8;
+      background: #eaf0f6;
+      border: 1px solid #c9d5e2;
       color: var(--ink);
       border-radius: 5px;
       padding: 0.16rem 0.56rem;
@@ -474,8 +474,8 @@
     .pager button {
       font: 600 0.77rem var(--sans);
       color: var(--ink);
-      background: #f4f0e4;
-      border: 1px solid #c7c0ad;
+      background: #f0f4f9;
+      border: 1px solid #c3cfdc;
       border-radius: 5px;
       padding: 0.34rem 0.72rem;
       cursor: pointer;
@@ -483,7 +483,7 @@
     }
 
     .pager button:hover {
-      background: #e7e1d0;
+      background: #dde6f0;
     }
 
     /* Bottom-right utility pills (Reduce Motion + Audio) */
@@ -856,36 +856,39 @@
 
     // ===== THREE.JS EDITORIAL DAYLIGHT SCENE =====
     const scene = new THREE.Scene();
-    scene.background = new THREE.Color(0xcfc7b4);
+    scene.background = new THREE.Color(0xc9d4e0);
 
     const renderer = new THREE.WebGLRenderer({ canvas: $('#c'), antialias: true, powerPreference: 'high-performance' });
     renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
     renderer.shadowMap.enabled = true;
-    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    renderer.shadowMap.type = THREE.PCFShadowMap; // radius chỉ hoạt động với loại này
     renderer.outputEncoding = THREE.sRGBEncoding;
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
     renderer.toneMappingExposure = 1.04;
 
     const camera = new THREE.PerspectiveCamera(36, 1, 0.1, 50);
 
-    // Warm editorial daylight lighting
-    scene.add(new THREE.HemisphereLight(0xfffbf2, 0x8f8268, 0.94));
+    // Ambient yếu hơn, tông lạnh nhẹ → bóng ngả xanh nhạt, ánh nắng ấm nổi bật
+    scene.add(new THREE.HemisphereLight(0xe4ecf6, 0x8f8268, 0.58));
 
-    const sun = new THREE.DirectionalLight(0xfff1d0, 0.92);
-    sun.position.set(-2.8, 5.4, 3.2);
+    const sun = new THREE.DirectionalLight(0xfff0cc, 1.55);
+    sun.position.set(-4.2, 3.9, 3.6);            // thấp hơn → bóng dài, đổ lên tường
+    sun.target.position.set(0.2, 0.8, -1.4);
+    scene.add(sun.target);
     sun.castShadow = true;
-    Object.assign(sun.shadow.camera, { left: -5.5, right: 5.5, top: 5.5, bottom: -3.5, near: 0.5, far: 16 });
+    Object.assign(sun.shadow.camera, { left: -4.2, right: 4.2, top: 4.2, bottom: -3.2, near: 1, far: 16 });
     sun.shadow.mapSize.set(2048, 2048);
-    sun.shadow.radius = 3.2;
-    sun.shadow.bias = -0.0005;
+    sun.shadow.radius = 4;
+    sun.shadow.bias = -0.0004;
+    sun.shadow.normalBias = 0.02;                // chống răng cưa trên vật mỏng (lá, folder)
     scene.add(sun);
 
     const skyFill = new THREE.DirectionalLight(0xdcebf7, 0.30);
     skyFill.position.set(0, 2.5, -4.5);
     scene.add(skyFill);
 
-    const lampLight = new THREE.PointLight(0xffbe6b, 0.60, 4.2);
-    lampLight.position.set(0.68, 1.68, -1.55);
+    const lampLight = new THREE.PointLight(0xffc97d, 0.78, 3.8);
+    lampLight.position.set(0.84, 1.38, -1.60);
     scene.add(lampLight);
     let lampOn = true;
 
@@ -956,14 +959,14 @@
 
     // ===== PROCEDURAL EDITORIAL TEXTURES =====
     const wallTex = tex(512, 512, (g, w, h) => {
-      g.fillStyle = '#8f9968';
+      g.fillStyle = '#9db8d4';
       g.fillRect(0, 0, w, h);
       for (let x = 0; x < w; x += 6) {
-        g.fillStyle = x % 12 === 0 ? 'rgba(62,72,42,0.085)' : 'rgba(242,239,222,0.05)';
+        g.fillStyle = x % 12 === 0 ? 'rgba(52,74,104,0.08)' : 'rgba(240,246,255,0.06)';
         g.fillRect(x, 0, 2, h);
       }
       for (let i = 0; i < 900; i++) {
-        g.fillStyle = i % 2 ? 'rgba(255,252,240,0.035)' : 'rgba(40,45,28,0.035)';
+        g.fillStyle = i % 2 ? 'rgba(255,255,255,0.04)' : 'rgba(30,45,70,0.035)';
         g.fillRect((i * 73) % w, (i * 137) % h, 2, 14);
       }
     });
@@ -971,7 +974,7 @@
     wallTex.repeat.set(4, 2);
 
     const sideWallTex = tex(256, 256, (g, w, h) => {
-      g.fillStyle = '#cec3ac';
+      g.fillStyle = '#eadfd3';
       g.fillRect(0, 0, w, h);
       g.strokeStyle = 'rgba(90,80,62,0.075)';
       g.lineWidth = 1;
@@ -999,7 +1002,7 @@
     });
 
     const trimTex = tex(256, 256, (g, w, h) => {
-      g.fillStyle = '#dad4c3';
+      g.fillStyle = '#e2e7ee';
       g.fillRect(0, 0, w, h);
       for (let y = 0; y < h; y += 5) {
         g.fillStyle = 'rgba(90,84,70,0.06)';
@@ -1033,6 +1036,7 @@
     );
     backWall.position.z = -2.5;
     backWall.receiveShadow = true;
+    backWall.material.shadowSide = THREE.DoubleSide;
     scene.add(backWall);
 
     // Left angled warm beige plaster wall + window reveal ledge (like reference left border!)
@@ -1042,12 +1046,13 @@
       -2.55, 2.8, -0.1, scene, 25
     );
     leftWall.rotation.y = 0.20;
+    leftWall.material.shadowSide = THREE.DoubleSide;
     const leftLedge = mk(B(0.22, 0.10, 1.15), M(0xe2dccb), -2.26, 1.38, 0.95, scene, 20);
     leftLedge.rotation.y = 0.20;
 
     // Stepped window casing, deep sill, & lower transom mullions
     const trimMat = new THREE.MeshStandardMaterial({ map: trimTex, roughness: 0.85 });
-    const trimLight = M(0xe7e2d3, { roughness: 0.85 });
+    const trimLight = M(0xeef1f5, { roughness: 0.85 });
     const winCx = -0.08; // window horizontal center
 
     mk(B(0.18, 2.88, 0.14), trimMat, -1.81, 2.82, -2.45);
@@ -1066,78 +1071,301 @@
       mk(B(0.065, 0.54, 0.07), trimMat, mxPos, 1.70, -2.49);
     });
 
-    // Painterly Daylight Sky, Rolling Hills, Stylized Trees & Wildflowers Outside Window
+    // Snowy winter landscape outside window
     const skyTex = tex(1600, 1050, (g, w, h) => {
       const sky = g.createLinearGradient(0, 0, 0, h * 0.66);
-      sky.addColorStop(0, '#97c1de');
-      sky.addColorStop(0.54, '#c6ddeb');
-      sky.addColorStop(1, '#e8efe2');
-      g.fillStyle = sky;
-      g.fillRect(0, 0, w, h);
+      sky.addColorStop(0, '#a9c4e4');
+      sky.addColorStop(0.55, '#d5e2f2');
+      sky.addColorStop(1, '#f1f4fa');
+      g.fillStyle = sky; g.fillRect(0, 0, w, h);
 
-      // Soft clouds
-      g.fillStyle = 'rgba(255, 253, 246, 0.42)';
+      g.fillStyle = 'rgba(255,255,255,0.55)';
       [[280, 195, 140, 32], [1180, 175, 170, 36], [780, 130, 130, 26]].forEach(([cx, cy, rw, rh]) => {
         g.beginPath(); g.ellipse(cx, cy, rw, rh, 0, 0, Math.PI * 2); g.fill();
       });
 
-      // Distant pale hills
-      g.fillStyle = '#c8d3b5';
-      g.beginPath();
-      g.moveTo(0, h * 0.62);
-      g.bezierCurveTo(w * 0.30, h * 0.54, w * 0.64, h * 0.65, w, h * 0.56);
-      g.lineTo(w, h); g.lineTo(0, h); g.closePath();
-      g.fill();
-      g.strokeStyle = 'rgba(65,78,52,0.36)';
+      g.strokeStyle = 'rgba(70,95,130,0.32)';
       g.lineWidth = 2.2;
-      g.stroke();
-
-      // Midground sage hills
-      g.fillStyle = '#9bb074';
-      g.beginPath();
-      g.moveTo(0, h * 0.68);
-      g.bezierCurveTo(w * 0.34, h * 0.60, w * 0.60, h * 0.70, w, h * 0.61);
-      g.lineTo(w, h); g.lineTo(0, h); g.closePath();
-      g.fill();
-      g.stroke();
-
-      // Foreground lush meadow with wildflowers (visible through lower panes!)
-      const meadow = g.createLinearGradient(0, h * 0.68, 0, h);
-      meadow.addColorStop(0, '#78984c');
-      meadow.addColorStop(1, '#5e7e38');
-      g.fillStyle = meadow;
-      g.beginPath();
-      g.moveTo(0, h * 0.73);
-      g.bezierCurveTo(w * 0.36, h * 0.67, w * 0.72, h * 0.75, w, h * 0.69);
-      g.lineTo(w, h); g.lineTo(0, h); g.closePath();
-      g.fill();
-      g.stroke();
-
-      const drawTree = (tx, ty, rx, ry, col) => {
-        g.strokeStyle = '#3b432e';
-        g.lineWidth = 3;
-        g.beginPath(); g.moveTo(tx, ty); g.lineTo(tx, ty + ry + 26); g.stroke();
-        g.fillStyle = col;
-        g.beginPath(); g.ellipse(tx, ty, rx, ry, 0, 0, Math.PI * 2); g.fill();
-        g.lineWidth = 2;
-        g.stroke();
+      const hills = (y0, y1, y2, y3, fill) => {
+        g.fillStyle = fill;
+        g.beginPath();
+        g.moveTo(0, h * y0);
+        g.bezierCurveTo(w * 0.32, h * y1, w * 0.62, h * y2, w, h * y3);
+        g.lineTo(w, h); g.lineTo(0, h); g.closePath();
+        g.fill(); g.stroke();
       };
-      drawTree(w * 0.23, h * 0.56, 15, 44, '#627c44');
-      drawTree(w * 0.31, h * 0.60, 26, 26, '#7d9659');
-      drawTree(w * 0.70, h * 0.57, 14, 38, '#5f7942');
-      drawTree(w * 0.78, h * 0.60, 22, 22, '#829c5e');
-      drawTree(w * 0.85, h * 0.58, 34, 32, '#6c874b');
+      hills(0.62, 0.54, 0.65, 0.56, '#e2eaf6');
+      hills(0.68, 0.60, 0.70, 0.61, '#cbdaee');
+      const snow = g.createLinearGradient(0, h * 0.68, 0, h);
+      snow.addColorStop(0, '#fafcfe'); snow.addColorStop(1, '#dfe8f4');
+      hills(0.73, 0.67, 0.75, 0.69, snow);
+
+      const pine = (tx, ty, s, col) => {
+        g.strokeStyle = '#3d4f6b'; g.lineWidth = 3;
+        g.beginPath(); g.moveTo(tx, ty + 70 * s); g.lineTo(tx, ty + 98 * s); g.stroke();
+        [0, 1, 2].forEach(k => {
+          const bw = (46 - k * 10) * s, by = ty + k * 26 * s;
+          g.fillStyle = col;
+          g.beginPath(); g.moveTo(tx, by - 38 * s); g.lineTo(tx + bw, by + 28 * s); g.lineTo(tx - bw, by + 28 * s); g.closePath();
+          g.fill(); g.lineWidth = 2; g.stroke();
+          g.fillStyle = '#fbfcfe';
+          g.beginPath(); g.moveTo(tx, by - 38 * s); g.lineTo(tx + bw * 0.45, by - 4 * s); g.lineTo(tx - bw * 0.45, by - 4 * s); g.closePath(); g.fill();
+        });
+      };
+      pine(w * 0.30, h * 0.50, 1.0, '#6f9f95');
+      pine(w * 0.37, h * 0.56, 0.7, '#7faea4');
+      pine(w * 0.66, h * 0.50, 0.9, '#6f9f95');
+      pine(w * 0.72, h * 0.56, 0.65, '#7faea4');
+      pine(w * 0.80, h * 0.52, 1.0, '#68998f');
 
       let seed = 19;
       const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
-      for (let i = 0; i < 140; i++) {
-        const fx = rnd() * w;
-        const fy = h * (0.74 + rnd() * 0.22);
-        g.fillStyle = rnd() < 0.68 ? '#fffdf5' : '#eba044';
-        g.beginPath(); g.arc(fx, fy, 2.8 + rnd() * 2.5, 0, Math.PI * 2); g.fill();
+      g.fillStyle = 'rgba(255,255,255,0.42)';
+      for (let i = 0; i < 85; i++) {
+        g.beginPath(); g.arc(rnd() * w, rnd() * h * 0.72, 1.5 + rnd() * 2, 0, Math.PI * 2); g.fill();
       }
     });
     plane(6.2, 4.05, skyTex, winCx, 2.68, -3.75, scene, false);
+
+    // ===== OUTDOOR WINTER LANE, PASSING VINTAGE CAR & LIVE FALLING SNOW =====
+    // 1. 3D snowy country road outside lower window panes (z = -3.18, y = 1.48)
+    const outRoadGrp = new THREE.Group();
+    outRoadGrp.position.set(winCx, 1.48, -3.18);
+    scene.add(outRoadGrp);
+
+    // Solid snowy embankment below road
+    const snowBankBase = new THREE.Mesh(B(6.2, 0.52, 0.56), M(0xe6eef8, { roughness: 0.95 }));
+    snowBankBase.position.set(0, -0.26, 0);
+    outRoadGrp.add(snowBankBase);
+
+    const roadTex = tex(512, 128, (g, w, h) => {
+      g.fillStyle = '#9aa9bc';
+      g.fillRect(0, 0, w, h);
+      // Soft snowy tire tracks
+      g.fillStyle = 'rgba(235, 242, 250, 0.28)';
+      g.fillRect(0, h * 0.20, w, 10);
+      g.fillRect(0, h * 0.72, w, 10);
+      // Dashed cream center lane line
+      g.fillStyle = 'rgba(250, 248, 240, 0.72)';
+      for (let x = 8; x < w; x += 42) g.fillRect(x, h / 2 - 2, 22, 4);
+      // Fluffy snow edges
+      g.fillStyle = '#f4f8fd';
+      g.fillRect(0, 0, w, 12);
+      g.fillRect(0, h - 12, w, 12);
+    });
+    roadTex.wrapS = THREE.RepeatWrapping;
+    roadTex.repeat.set(4, 1);
+    const roadMesh = new THREE.Mesh(
+      new THREE.PlaneGeometry(6.2, 0.36),
+      new THREE.MeshBasicMaterial({ map: roadTex })
+    );
+    roadMesh.rotation.x = -Math.PI / 2;
+    roadMesh.position.y = 0.003;
+    outRoadGrp.add(roadMesh);
+
+    // Soft snow curbs & tiny snow-capped wooden fence posts along back edge
+    [-0.19, 0.19].forEach(rz => {
+      const curb = new THREE.Mesh(B(6.2, 0.028, 0.06), M(0xf5f8fd, { roughness: 0.95 }));
+      curb.position.set(0, 0.014, rz);
+      addInk(curb, 25, true);
+      outRoadGrp.add(curb);
+    });
+    [-1.45, -0.72, 0.0, 0.72, 1.45].forEach(fx => {
+      const post = new THREE.Mesh(B(0.032, 0.14, 0.032), M(0x7c5c43));
+      post.position.set(fx, 0.07, -0.21);
+      addInk(post, 22, true);
+      outRoadGrp.add(post);
+      const cap = new THREE.Mesh(B(0.04, 0.022, 0.04), M(0xf7faff));
+      cap.position.set(fx, 0.148, -0.21);
+      outRoadGrp.add(cap);
+    });
+
+    // 2. Illustrated 3D Vintage Winter Car (cruises past occasionally!)
+    const outdoorCar = new THREE.Group();
+    outdoorCar.position.set(-3.4, 1.484, -3.12);
+    scene.add(outdoorCar);
+
+    const carColors = [0xd96857, 0xe5b54f, 0x5d968a, 0x678cb8];
+    const carBodyMat = M(carColors[0], { roughness: 0.65 });
+
+    // Sculpted vintage station-wagon / hatchback profile (+X = forward)
+    const carChassisShape = new THREE.Shape();
+    carChassisShape.moveTo(-0.27, 0.038);
+    carChassisShape.lineTo(0.27, 0.038);
+    carChassisShape.quadraticCurveTo(0.295, 0.042, 0.295, 0.078);
+    carChassisShape.lineTo(0.285, 0.118);
+    carChassisShape.quadraticCurveTo(0.275, 0.132, 0.17, 0.138);
+    carChassisShape.lineTo(0.105, 0.215);
+    carChassisShape.quadraticCurveTo(0.09, 0.228, 0.05, 0.228);
+    carChassisShape.lineTo(-0.155, 0.228);
+    carChassisShape.quadraticCurveTo(-0.185, 0.228, -0.21, 0.198);
+    carChassisShape.lineTo(-0.255, 0.135);
+    carChassisShape.quadraticCurveTo(-0.29, 0.128, -0.29, 0.092);
+    carChassisShape.lineTo(-0.29, 0.052);
+    carChassisShape.quadraticCurveTo(-0.29, 0.038, -0.27, 0.038);
+    const carGeo = new THREE.ExtrudeGeometry(carChassisShape, { depth: 0.22, bevelEnabled: true, bevelThickness: 0.012, bevelSize: 0.01, bevelSegments: 2 });
+    carGeo.translate(0, 0, -0.11);
+    const carBodyMesh = new THREE.Mesh(carGeo, carBodyMat);
+    addInk(carBodyMesh, 26);
+    outdoorCar.add(carBodyMesh);
+
+    // Tinted winter-sky cabin windows (front + rear side panes)
+    const winGlassMat = new THREE.MeshBasicMaterial({ color: 0xd8eaf8 });
+    [-0.117, 0.117].forEach(wz => {
+      const sideWinShape = new THREE.Shape();
+      sideWinShape.moveTo(-0.19, 0.142);
+      sideWinShape.lineTo(0.145, 0.142);
+      sideWinShape.lineTo(0.09, 0.210);
+      sideWinShape.lineTo(-0.165, 0.210);
+      sideWinShape.closePath();
+      const wg = new THREE.Mesh(new THREE.ShapeGeometry(sideWinShape), winGlassMat);
+      wg.position.z = wz;
+      if (wz < 0) wg.rotation.y = Math.PI;
+      outdoorCar.add(wg);
+    });
+    // B-pillar divider
+    const pillar = new THREE.Mesh(B(0.018, 0.072, 0.238), carBodyMat);
+    pillar.position.set(-0.02, 0.176, 0);
+    outdoorCar.add(pillar);
+
+    // Chrome bumpers, warm headlights + soft beam cones, and ruby taillights
+    const bumperMat = M(0xe8edf4, { roughness: 0.35, metalness: 0.4 });
+    const fBumper = new THREE.Mesh(B(0.024, 0.022, 0.23), bumperMat);
+    fBumper.position.set(0.298, 0.052, 0);
+    outdoorCar.add(fBumper);
+    const rBumper = new THREE.Mesh(B(0.024, 0.022, 0.23), bumperMat);
+    rBumper.position.set(-0.294, 0.052, 0);
+    outdoorCar.add(rBumper);
+
+    const headMat = new THREE.MeshBasicMaterial({ color: 0xfff3b8 });
+    const tailMat = new THREE.MeshBasicMaterial({ color: 0xe0483e });
+    const beamMat = new THREE.MeshBasicMaterial({
+      color: 0xfff4c4,
+      transparent: true,
+      opacity: 0.20,
+      side: THREE.DoubleSide,
+      depthWrite: false,
+      blending: THREE.AdditiveBlending
+    });
+    [-0.072, 0.072].forEach(lz => {
+      const hl = new THREE.Mesh(new THREE.SphereGeometry(0.018, 10, 8), headMat);
+      hl.position.set(0.295, 0.092, lz);
+      outdoorCar.add(hl);
+
+      const beam = new THREE.Mesh(new THREE.ConeGeometry(0.085, 0.38, 12, 1, true), beamMat);
+      beam.rotation.z = Math.PI / 2;
+      beam.position.set(0.49, 0.082, lz);
+      outdoorCar.add(beam);
+
+      const tl = new THREE.Mesh(B(0.012, 0.024, 0.032), tailMat);
+      tl.position.set(-0.292, 0.092, lz);
+      outdoorCar.add(tl);
+    });
+
+    // Optional roof-rack mini Christmas tree (strapped horizontally on alternating trips!)
+    const roofTree = new THREE.Group();
+    roofTree.position.set(-0.04, 0.242, 0);
+    outdoorCar.add(roofTree);
+    const rackBar1 = new THREE.Mesh(B(0.014, 0.014, 0.20), bumperMat);
+    rackBar1.position.set(-0.08, -0.006, 0);
+    const rackBar2 = rackBar1.clone();
+    rackBar2.position.x = 0.06;
+    roofTree.add(rackBar1, rackBar2);
+    const miniPineMat = M(0x3d7538);
+    const miniCone1 = new THREE.Mesh(new THREE.ConeGeometry(0.055, 0.15, 10), miniPineMat);
+    miniCone1.rotation.z = Math.PI / 2;
+    miniCone1.position.set(-0.02, 0.032, 0);
+    const miniCone2 = new THREE.Mesh(new THREE.ConeGeometry(0.044, 0.13, 10), miniPineMat);
+    miniCone2.rotation.z = Math.PI / 2;
+    miniCone2.position.set(-0.08, 0.032, 0);
+    const miniTrunk = new THREE.Mesh(C(0.012, 0.012, 0.06, 8), M(0x6e472b));
+    miniTrunk.rotation.z = Math.PI / 2;
+    miniTrunk.position.set(0.065, 0.032, 0);
+    roofTree.add(miniCone1, miniCone2, miniTrunk);
+
+    // 4 spinning wheels with dark tires & cream vintage hubcaps
+    const tireMat = M(0x272c34, { roughness: 0.85 });
+    const hubMat = M(0xedf1f7, { roughness: 0.5 });
+    const wheelGeo = C(0.048, 0.048, 0.034, 16);
+    wheelGeo.rotateX(Math.PI / 2);
+    const hubGeo = C(0.026, 0.026, 0.038, 12);
+    hubGeo.rotateX(Math.PI / 2);
+    const carWheels = [];
+    [[-0.175, -0.108], [0.175, -0.108], [-0.175, 0.108], [0.175, 0.108]].forEach(([wx, wz]) => {
+      const wg = new THREE.Group();
+      wg.position.set(wx, 0.048, wz);
+      const tire = new THREE.Mesh(wheelGeo, tireMat);
+      addInk(tire, 35, true);
+      wg.add(tire);
+      wg.add(new THREE.Mesh(hubGeo, hubMat));
+      outdoorCar.add(wg);
+      carWheels.push(wg);
+    });
+
+    // Gentle white exhaust vapor puffs behind tailpipe
+    const puffGeo = new THREE.SphereGeometry(0.022, 8, 6);
+    const carPuffs = [0, 1, 2].map(i => {
+      const pm = new THREE.MeshBasicMaterial({ color: 0xf6f9ff, transparent: true, opacity: 0.0, depthWrite: false });
+      const p = new THREE.Mesh(puffGeo, pm);
+      p.position.set(-0.34 - i * 0.06, 0.055, -0.06);
+      outdoorCar.add(p);
+      return { mesh: p, mat: pm, offset: i / 3 };
+    });
+
+    // Car scheduling state: first pass soon (2.4s), then occasional passes every 9–15s!
+    const carState = {
+      active: false,
+      nextAt: 2400,
+      dir: 1,
+      x: -3.4,
+      speed: 0.82,
+      tripIdx: 0,
+      lastT: 0
+    };
+    outdoorCar.visible = false;
+
+    // 3. Live 3D Falling Snowflakes Outside Window (z = -2.62 .. -3.62)
+    const SNOW_COUNT = 240;
+    const snowPositions = new Float32Array(SNOW_COUNT * 3);
+    const snowMeta = [];
+    for (let i = 0; i < SNOW_COUNT; i++) {
+      const sx = (Math.random() - 0.5) * 4.8 + winCx;
+      const sy = 1.25 + Math.random() * 3.15;
+      const sz = -2.62 - Math.random() * 1.0;
+      snowPositions[i * 3] = sx;
+      snowPositions[i * 3 + 1] = sy;
+      snowPositions[i * 3 + 2] = sz;
+      snowMeta.push({
+        vy: 0.24 + Math.random() * 0.26,
+        swayAmp: 0.08 + Math.random() * 0.12,
+        swayFreq: 0.7 + Math.random() * 0.8,
+        phase: Math.random() * Math.PI * 2,
+        baseX: sx
+      });
+    }
+    const snowGeo = new THREE.BufferGeometry();
+    snowGeo.setAttribute('position', new THREE.BufferAttribute(snowPositions, 3));
+    const flakeTex = tex(32, 32, (g, w, h) => {
+      const grd = g.createRadialGradient(w / 2, h / 2, 1, w / 2, h / 2, w / 2);
+      grd.addColorStop(0.0, 'rgba(255, 255, 255, 1)');
+      grd.addColorStop(0.55, 'rgba(248, 252, 255, 0.82)');
+      grd.addColorStop(1.0, 'rgba(248, 252, 255, 0)');
+      g.fillStyle = grd;
+      g.fillRect(0, 0, w, h);
+    });
+    const snowPoints = new THREE.Points(
+      snowGeo,
+      new THREE.PointsMaterial({
+        map: flakeTex,
+        size: 0.058,
+        sizeAttenuation: true,
+        transparent: true,
+        opacity: 0.90,
+        depthWrite: false
+      })
+    );
+    snowPoints.raycast = () => {};
+    scene.add(snowPoints);
 
     // Diagonal golden sunlight wash on right olive wall
     const sunWashTex = tex(512, 512, (g, w, h) => {
@@ -1189,21 +1417,30 @@
     deskSun.position.set(0.05, 0.967, -1.23);
     scene.add(deskSun);
 
-    // Foreground wooden chair backrest peeking at bottom-center edge (like reference!)
+    // Complete foreground wooden desk chair (seat, cushion, 4 legs & backrest)
     const chair = new THREE.Group();
     chair.position.set(0.14, 0.0, -0.28);
     chair.rotation.y = 0.25;
     scene.add(chair);
     const walnut = M(0x7c5032);
-    const chairBack = mk(B(0.66, 0.24, 0.05), walnut, 0, 0.92, 0, chair, 20);
-    chairBack.rotation.x = 0.08;
+    mk(B(0.58, 0.045, 0.50), walnut, 0, 0.47, -0.22, chair, 20);
+    mk(B(0.54, 0.045, 0.46), M(0xe5e0d5), 0, 0.51, -0.22, chair, 22);
+    [[-0.24, -0.42], [0.24, -0.42], [-0.24, -0.02], [0.24, -0.02]].forEach(([lx, lz]) => {
+      mk(B(0.05, 0.46, 0.05), walnut, lx, 0.23, lz, chair, 20);
+    });
+    [-0.24, 0.24].forEach(px => {
+      const post = mk(B(0.048, 0.50, 0.048), walnut, px, 0.72, -0.01, chair, 20);
+      post.rotation.x = 0.06;
+    });
+    const chairBack = mk(B(0.64, 0.24, 0.045), walnut, 0, 0.88, 0.01, chair, 20);
+    chairBack.rotation.x = 0.06;
 
     // Right-hand putty filing cabinet + ceramic pencil cup + hardcover book (bottom-right of viewport!)
     const cab = new THREE.Group();
     cab.position.set(1.68, 0, -1.22);
     scene.add(cab);
-    mk(B(0.82, 0.86, 1.08), M(0xa9a598), 0, 0.43, 0, cab, 20);
-    mk(B(0.70, 0.30, 0.025), M(0x9e9a8d), 0, 0.62, 0.545, cab, 20);
+    mk(B(0.82, 0.86, 1.08), M(0xb5bcc6), 0, 0.43, 0, cab, 20);
+    mk(B(0.70, 0.30, 0.025), M(0xa9b1bc), 0, 0.62, 0.545, cab, 20);
     mk(B(0.18, 0.055, 0.038), M(0xb88b4a), 0, 0.73, 0.555, cab, 20);
 
     // Ceramic pencil cup with 5 angled wooden pencils
@@ -1230,82 +1467,347 @@
     mk(B(0.36, 0.065, 0.46), M(0xc79b63), 0, 0.032, 0, cabBook, 20);
     mk(B(0.33, 0.048, 0.43), M(0xf4efe2), 0.012, 0.033, 0, cabBook, 20);
 
-    // ===== 3. LEFT FOREGROUND: LUSH FIDDLE-LEAF FIG PLANT =====
-    const plant = new THREE.Group();
-    plant.position.set(-1.85, 0, -1.72);
-    scene.add(plant);
+    // ===== 3. LEFT FOREGROUND: SCULPTED PLUSH CHRISTMAS TREE =====
+    const tree = new THREE.Group();
+    tree.position.set(-1.85, 0, -1.72);
+    scene.add(tree);
 
-    mk(C(0.28, 0.22, 0.56, 20), M(0xd8d2c1), 0, 0.28, 0, plant, 28);
-    mk(C(0.30, 0.29, 0.055, 20), M(0xe2ddd0), 0, 0.56, 0, plant, 28);
-    mk(C(0.26, 0.26, 0.04, 18), M(0x5c4632), 0, 0.55, 0, plant, null);
-
-    const stemMat = M(0x6e553e);
-    const makeStem = (pts, rad = 0.024) => {
-      const curve = new THREE.CatmullRomCurve3(pts.map(p => new THREE.Vector3(...p)));
-      const geo = new THREE.TubeGeometry(curve, 16, rad, 8, false);
-      const m = new THREE.Mesh(geo, stemMat);
-      m.castShadow = true;
-      addInk(m, 32, true);
-      plant.add(m);
-    };
-    makeStem([[0, 0.55, 0], [-0.04, 1.32, 0.03], [-0.10, 2.18, -0.02], [-0.03, 3.05, 0.04]], 0.026);
-    makeStem([[-0.05, 1.42, 0.02], [-0.30, 1.98, 0.14], [-0.44, 2.58, 0.18]], 0.018);
-    makeStem([[-0.06, 1.80, 0.0], [0.20, 2.34, 0.12], [0.30, 2.84, 0.15]], 0.018);
-
-    const leafShape = new THREE.Shape();
-    leafShape.moveTo(0, 0);
-    leafShape.bezierCurveTo(0.10, 0.07, 0.13, 0.20, 0.09, 0.29);
-    leafShape.bezierCurveTo(0.16, 0.40, 0.17, 0.56, 0.0, 0.65);
-    leafShape.bezierCurveTo(-0.17, 0.56, -0.16, 0.40, -0.09, 0.29);
-    leafShape.bezierCurveTo(-0.13, 0.20, -0.10, 0.07, 0, 0);
-    const leafGeo = new THREE.ExtrudeGeometry(leafShape, { depth: 0.007, bevelEnabled: false, curveSegments: 10 });
-
-    const leafPalette = [M(0x5e7040), M(0x6e824c), M(0x4e5f34), M(0x7a8e56)];
-    const leaves = [];
-    const leafSpecs = [
-      [-0.10, 1.02, 0.10, 0.55, 0.4, -0.35, 0.92],
-      [0.12, 1.10, 0.12, 0.62, -0.5, 0.28, 0.90],
-      [-0.22, 1.25, -0.04, 0.45, 0.9, -0.42, 0.96],
-      [0.06, 1.34, 0.16, 0.72, -0.2, 0.18, 0.92],
-      [-0.32, 1.56, 0.16, 0.58, 0.65, -0.38, 1.02],
-      [0.18, 1.62, 0.14, 0.64, -0.62, 0.32, 0.98],
-      [-0.12, 1.72, 0.20, 0.78, 0.12, -0.1, 1.04],
-      [-0.42, 1.88, 0.08, 0.48, 1.05, -0.45, 1.0],
-      [0.26, 1.92, 0.06, 0.52, -0.85, 0.38, 0.96],
-      [-0.18, 2.02, 0.20, 0.68, 0.35, -0.22, 1.05],
-      [0.10, 2.08, 0.20, 0.74, -0.28, 0.18, 1.02],
-      [-0.46, 2.24, 0.18, 0.56, 0.78, -0.42, 1.05],
-      [0.30, 2.30, 0.15, 0.62, -0.72, 0.35, 0.98],
-      [-0.14, 2.38, 0.18, 0.70, 0.18, -0.15, 1.06],
-      [-0.52, 2.54, 0.14, 0.46, 0.95, -0.48, 0.98],
-      [0.36, 2.58, 0.14, 0.55, -0.82, 0.42, 0.94],
-      [-0.26, 2.66, 0.18, 0.66, 0.42, -0.25, 1.0],
-      [0.14, 2.72, 0.18, 0.68, -0.35, 0.22, 0.98],
-      [-0.10, 2.86, 0.14, 0.60, 0.15, -0.18, 0.95],
-      [0.28, 2.90, 0.14, 0.52, -0.65, 0.30, 0.90],
-      [-0.30, 3.00, 0.10, 0.48, 0.62, -0.32, 0.90],
-      [0.02, 3.12, 0.10, 0.52, -0.08, 0.06, 0.88]
+    // Plush snow platform skirt & sculpted flared bark trunk (matches 3D reference!)
+    const snowSkirtMat = M(0xf5f8fc, { roughness: 0.92 });
+    const skirtPts = [
+      new THREE.Vector2(0.0, 0.0),
+      new THREE.Vector2(0.68, 0.0),
+      new THREE.Vector2(0.68, 0.032),
+      new THREE.Vector2(0.64, 0.058),
+      new THREE.Vector2(0.42, 0.072),
+      new THREE.Vector2(0.0, 0.082)
     ];
-    leafSpecs.forEach(([lx, ly, lz, rx, ry, rz, sc], idx) => {
-      const piv = new THREE.Group();
-      piv.position.set(lx, ly, lz);
-      piv.rotation.set(rx, ry, rz);
-      piv.scale.setScalar(sc);
-      const lf = new THREE.Mesh(leafGeo, leafPalette[idx % leafPalette.length]);
-      lf.castShadow = true;
-      lf.receiveShadow = true;
-      addInk(lf, 18);
-      const veinGeo = new THREE.BufferGeometry().setFromPoints([
-        new THREE.Vector3(0, 0.02, 0.009),
-        new THREE.Vector3(0, 0.58, 0.009)
-      ]);
-      const vein = new THREE.Line(veinGeo, INK_SOFT);
-      vein.raycast = () => {};
-      lf.add(vein);
-      piv.add(lf);
-      plant.add(piv);
-      leaves.push({ piv, baseZ: rz, phase: idx * 0.7 });
+    const skirtGeo = new THREE.LatheGeometry(skirtPts, 32);
+    mk(skirtGeo, snowSkirtMat, 0, 0, 0, tree, null);
+
+    // Flared tree trunk with subtle vertical bark texture
+    const barkTex = tex(128, 128, (g, w, h) => {
+      g.fillStyle = '#6b4429';
+      g.fillRect(0, 0, w, h);
+      for (let x = 0; x < w; x += 5) {
+        g.fillStyle = x % 10 === 0 ? 'rgba(42,24,12,0.32)' : 'rgba(145,98,62,0.18)';
+        g.fillRect(x, 0, 2, h);
+      }
     });
+    barkTex.wrapS = barkTex.wrapT = THREE.RepeatWrapping;
+    const trunkPts = [
+      new THREE.Vector2(0.175, 0.05),
+      new THREE.Vector2(0.145, 0.16),
+      new THREE.Vector2(0.125, 0.38),
+      new THREE.Vector2(0.110, 0.68),
+      new THREE.Vector2(0.085, 0.95)
+    ];
+    const trunkGeo = new THREE.LatheGeometry(trunkPts, 20);
+    mk(trunkGeo, new THREE.MeshStandardMaterial({ map: barkTex, roughness: 0.9 }), 0, 0, 0, tree, null);
+
+    // Dark-forest interior core cone for deep natural Ambient Occlusion between boughs
+    const coreCone = new THREE.Mesh(new THREE.ConeGeometry(0.46, 2.05, 18), M(0x234722, { roughness: 0.95 }));
+    coreCone.position.set(0, 1.72, 0);
+    coreCone.castShadow = true;
+    coreCone.receiveShadow = true;
+    tree.add(coreCone);
+
+    // Custom sculpted plump, drooping teardrop pine-bough geometry
+    const boughGeo = (() => {
+      const US = 16, VS = 14;
+      const pos = [], uvs = [], idx = [];
+      for (let i = 0; i <= US; i++) {
+        const u = i / US;
+        const cz = u * 1.0;
+        const cy = -0.09 * u - 0.30 * u * u;
+        // Tangent & upward normal in YZ plane
+        const ty = -0.09 - 0.60 * u, tz = 1.0;
+        const tl = Math.hypot(ty, tz);
+        const ny = tz / tl, nz = -ty / tl;
+        // Chubby pillowy lobe with smooth hemispherical tip dome
+        const belly = 0.42 + 0.58 * Math.sin(Math.min(1, u / 0.78) * Math.PI * 0.76);
+        const tipCap = u < 0.74 ? 1.0 : Math.max(0.004, Math.sqrt(Math.max(0, 1 - Math.pow((u - 0.74) / 0.26, 2))));
+        const rx = 0.255 * belly * tipCap;
+        const ry = 0.142 * belly * tipCap;
+        for (let j = 0; j <= VS; j++) {
+          const v = j / VS, th = v * Math.PI * 2;
+          const ct = Math.cos(th), st = Math.sin(th);
+          pos.push(ct * rx, cy + st * ry * ny, cz + st * ry * nz);
+          uvs.push(v, u);
+        }
+      }
+      const stride = VS + 1;
+      for (let i = 0; i < US; i++) {
+        for (let j = 0; j < VS; j++) {
+          const a = i * stride + j, b = (i + 1) * stride + j;
+          const c = i * stride + j + 1, d = (i + 1) * stride + j + 1;
+          idx.push(a, c, b, b, c, d);
+        }
+      }
+      const geo = new THREE.BufferGeometry();
+      geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+      geo.setAttribute('uv', new THREE.Float32BufferAttribute(uvs, 2));
+      geo.setIndex(idx);
+      geo.computeVertexNormals();
+      return geo;
+    })();
+
+    // Subtle velvety pine-needle micro-texture in lush evergreen shades
+    const makePineMat = hex => M(hex, { roughness: 0.72, metalness: 0.02 });
+    const pineShades = [
+      makePineMat(0x3f7838),
+      makePineMat(0x498440),
+      makePineMat(0x376c32),
+      makePineMat(0x528e47)
+    ];
+
+    // 8 dense staggered rings of plump scalloped boughs
+    const BOUGH_TIERS = [
+      { y: 0.88, len: 0.74, sc: 1.08, n: 14, tilt: 0.05 },
+      { y: 1.12, len: 0.67, sc: 1.02, n: 13, tilt: 0.04 },
+      { y: 1.35, len: 0.59, sc: 0.95, n: 12, tilt: 0.03 },
+      { y: 1.57, len: 0.52, sc: 0.88, n: 11, tilt: 0.02 },
+      { y: 1.78, len: 0.44, sc: 0.81, n: 10, tilt: 0.01 },
+      { y: 1.98, len: 0.37, sc: 0.73, n: 9,  tilt: 0.00 },
+      { y: 2.17, len: 0.30, sc: 0.65, n: 8,  tilt: -0.02 },
+      { y: 2.35, len: 0.23, sc: 0.56, n: 7,  tilt: -0.04 },
+      { y: 2.51, len: 0.16, sc: 0.46, n: 6,  tilt: -0.06 }
+    ];
+
+    let boughSeed = 11;
+    const bRnd = () => ((boughSeed = (boughSeed * 16807) % 2147483647) / 2147483647);
+
+    BOUGH_TIERS.forEach((t, ti) => {
+      const twist = (ti % 2) * (Math.PI / t.n) + ti * 0.19;
+      for (let k = 0; k < t.n; k++) {
+        const ang = (k / t.n) * Math.PI * 2 + twist + (bRnd() - 0.5) * 0.06;
+        const m = new THREE.Mesh(boughGeo, pineShades[(ti + k) % pineShades.length]);
+        const jitter = 0.96 + bRnd() * 0.08;
+        m.position.set(0, t.y + (bRnd() - 0.5) * 0.018, 0);
+        m.rotation.order = 'YXZ';
+        m.rotation.y = ang;
+        m.rotation.x = t.tilt + (bRnd() - 0.5) * 0.04;
+        m.scale.set(t.sc * jitter, t.sc * jitter, t.len * jitter);
+        m.castShadow = true;
+        m.receiveShadow = true;
+        tree.add(m);
+      }
+    });
+
+    // Smooth rounded teardrop crown cap at apex (blends seamlessly into star finial)
+    const crownPts = [
+      new THREE.Vector2(0.0, 2.38),
+      new THREE.Vector2(0.15, 2.42),
+      new THREE.Vector2(0.135, 2.52),
+      new THREE.Vector2(0.095, 2.64),
+      new THREE.Vector2(0.045, 2.74),
+      new THREE.Vector2(0.0, 2.79)
+    ];
+    mk(new THREE.LatheGeometry(crownPts, 18), pineShades[1], 0, 0, 0, tree, null);
+
+    // Outer envelope helper matching bough tip radius at height y
+    const outerRadiusAt = y => {
+      const u = Math.max(0, Math.min(1, (y - 0.62) / (2.68 - 0.62)));
+      return 0.71 * (1 - 0.86 * Math.pow(u, 0.94));
+    };
+
+    // Festooned Gold & Frost-Silver Beaded Tinsel Garlands (draped in scalloped swags!)
+    const goldTinselMat = M(0xe8bd4c, { roughness: 0.30, metalness: 0.55, emissive: 0x3a2805 });
+    const silverTinselMat = M(0xe3ebf5, { roughness: 0.28, metalness: 0.48, emissive: 0x182230 });
+
+    function addGarland(y0, y1, turns, swagsPerTurn, sag, aStart, mat) {
+      const pts = [];
+      const steps = 96;
+      for (let i = 0; i <= steps; i++) {
+        const u = i / steps;
+        const baseY = y0 + (y1 - y0) * u;
+        const ang = aStart + u * Math.PI * 2 * turns;
+        const dip = Math.abs(Math.sin(u * Math.PI * turns * swagsPerTurn));
+        const y = baseY - sag * (0.25 + 0.75 * dip);
+        const rr = outerRadiusAt(y) * (0.95 + 0.05 * (1 - dip));
+        pts.push(new THREE.Vector3(Math.cos(ang) * rr, y, Math.sin(ang) * rr));
+      }
+      const curve = new THREE.CatmullRomCurve3(pts);
+      const tube = new THREE.Mesh(new THREE.TubeGeometry(curve, 96, 0.013, 7, false), mat);
+      tube.castShadow = true;
+      tree.add(tube);
+    }
+    addGarland(0.76, 1.18, 1.05, 6, 0.055, -0.4, goldTinselMat);
+    addGarland(1.16, 1.56, 1.05, 6, 0.048, 0.8, silverTinselMat);
+    addGarland(1.54, 1.94, 1.05, 5, 0.042, 2.1, goldTinselMat);
+    addGarland(1.92, 2.28, 1.02, 5, 0.034, 3.4, silverTinselMat);
+    addGarland(2.26, 2.58, 0.95, 4, 0.026, 4.6, goldTinselMat);
+
+    // Glossy Patterned Ornaments Hanging with Metallic Gold Crown Caps
+    function makeOrnamentMat(baseHex, bandHex, hasFlake) {
+      const map = tex(128, 128, (g, w, h) => {
+        g.fillStyle = baseHex;
+        g.fillRect(0, 0, w, h);
+        g.fillStyle = bandHex;
+        g.fillRect(0, h * 0.40, w, 5);
+        g.fillRect(0, h * 0.60, w, 5);
+        if (hasFlake) {
+          g.strokeStyle = bandHex;
+          g.lineWidth = 2.2;
+          for (let k = 0; k < 4; k++) {
+            const cx = (k + 0.5) * (w / 4), cy = h * 0.50;
+            for (let a = 0; a < 3; a++) {
+              const th = (a * Math.PI) / 3;
+              g.beginPath();
+              g.moveTo(cx - Math.cos(th) * 7, cy - Math.sin(th) * 7);
+              g.lineTo(cx + Math.cos(th) * 7, cy + Math.sin(th) * 7);
+              g.stroke();
+            }
+          }
+        } else {
+          g.fillRect(0, h * 0.49, w, 6);
+        }
+      });
+      return new THREE.MeshStandardMaterial({ map, roughness: 0.20, metalness: 0.22 });
+    }
+
+    const ornamentMats = [
+      makeOrnamentMat('#cc352d', '#fff6e8', true),  // Festive crimson + snowflakes
+      makeOrnamentMat('#3b7ec2', '#f2f7ff', true),  // Nordic blue + snowflakes
+      makeOrnamentMat('#e3af3c', '#fff4d4', false), // Honey gold + ivory stripes
+      M(0x418d42, { roughness: 0.22, metalness: 0.25 }), // Glossy emerald
+      M(0xdfe6ef, { roughness: 0.18, metalness: 0.38 })  // Pearl silver
+    ];
+    const capGoldMat = M(0xe6b94c, { roughness: 0.28, metalness: 0.65 });
+    const baubleSphereGeo = new THREE.SphereGeometry(0.052, 18, 14);
+    const baubleCapGeo = new THREE.CylinderGeometry(0.014, 0.017, 0.018, 10);
+    const baubleLoopGeo = new THREE.TorusGeometry(0.009, 0.0025, 6, 12);
+
+    let ornIdx = 0;
+    [
+      [0.72, 8],
+      [1.08, 7],
+      [1.44, 6],
+      [1.80, 5],
+      [2.16, 4]
+    ].forEach(([py, count], ringIdx) => {
+      for (let k = 0; k < count; k++) {
+        const ang = (k / count) * Math.PI * 2 + ringIdx * 0.68;
+        const y = py + (k % 2) * 0.09;
+        const rr = outerRadiusAt(y) * 0.96;
+        const bg = new THREE.Group();
+        bg.position.set(Math.cos(ang) * rr, y, Math.sin(ang) * rr);
+        const sphere = new THREE.Mesh(baubleSphereGeo, ornamentMats[ornIdx++ % ornamentMats.length]);
+        sphere.castShadow = true;
+        bg.add(sphere);
+        const cap = new THREE.Mesh(baubleCapGeo, capGoldMat);
+        cap.position.y = 0.053;
+        bg.add(cap);
+        const ring = new THREE.Mesh(baubleLoopGeo, capGoldMat);
+        ring.position.y = 0.065;
+        bg.add(ring);
+        tree.add(bg);
+      }
+    });
+
+    // Warm Twinkling Fairy Bulbs + Soft Golden Halo Sprites Nestled Between Boughs
+    const glowSpriteTex = tex(64, 64, (g, w, h) => {
+      const grd = g.createRadialGradient(w / 2, h / 2, 2, w / 2, h / 2, w / 2);
+      grd.addColorStop(0.0, 'rgba(255, 248, 210, 0.95)');
+      grd.addColorStop(0.35, 'rgba(255, 212, 115, 0.52)');
+      grd.addColorStop(1.0, 'rgba(255, 190, 80, 0)');
+      g.fillStyle = grd;
+      g.fillRect(0, 0, w, h);
+    });
+    const bulbGeo = new THREE.SphereGeometry(0.017, 8, 6);
+    const bulbCoreMat = new THREE.MeshBasicMaterial({ color: 0xfff4c8 });
+    const treeLights = [];
+
+    for (let i = 0; i < 44; i++) {
+      const u = i / 43;
+      const y = 0.74 + u * 1.82;
+      const rr = outerRadiusAt(y) * 0.89;
+      const ang = u * Math.PI * 2 * 5.4 + 0.3;
+      const lx = Math.cos(ang) * rr, lz = Math.sin(ang) * rr;
+
+      const m = new THREE.Mesh(bulbGeo, bulbCoreMat);
+      m.position.set(lx, y, lz);
+      m.raycast = () => {};
+      tree.add(m);
+
+      const spMat = new THREE.SpriteMaterial({
+        map: glowSpriteTex,
+        transparent: true,
+        blending: THREE.AdditiveBlending,
+        depthWrite: false,
+        opacity: 0.75
+      });
+      const halo = new THREE.Sprite(spMat);
+      halo.position.set(lx, y, lz);
+      halo.scale.setScalar(0.13);
+      halo.raycast = () => {};
+      tree.add(halo);
+
+      treeLights.push({ m, halo, phase: i * 0.85 });
+    }
+
+    // 3D Faceted Puffy Star Topper + Finial Cone + Starlight Halo
+    mk(new THREE.ConeGeometry(0.032, 0.12, 12), capGoldMat, 0, 2.79, 0, tree, null);
+
+    const puffyStarGeo = (() => {
+      const pts = [];
+      for (let i = 0; i < 10; i++) {
+        const ang = Math.PI / 2 + (i * Math.PI) / 5;
+        const rad = i % 2 === 0 ? 0.145 : 0.064;
+        pts.push([Math.cos(ang) * rad, Math.sin(ang) * rad, 0]);
+      }
+      const F = [0, 0, 0.052], Bk = [0, 0, -0.052];
+      const verts = [];
+      for (let i = 0; i < 10; i++) {
+        const a = pts[i], b = pts[(i + 1) % 10];
+        verts.push(...F, ...a, ...b);
+        verts.push(...Bk, ...b, ...a);
+      }
+      const geo = new THREE.BufferGeometry();
+      geo.setAttribute('position', new THREE.Float32BufferAttribute(verts, 3));
+      geo.computeVertexNormals();
+      return geo;
+    })();
+    const starMat = M(0xffcf58, { roughness: 0.26, metalness: 0.35, emissive: 0x9a6b12 });
+    const star = mk(puffyStarGeo, starMat, 0, 2.91, 0, tree, null);
+
+    const starHalo = new THREE.Sprite(new THREE.SpriteMaterial({
+      map: glowSpriteTex,
+      transparent: true,
+      blending: THREE.AdditiveBlending,
+      depthWrite: false,
+      opacity: 0.82
+    }));
+    starHalo.position.set(0, 2.91, 0);
+    starHalo.scale.setScalar(0.46);
+    starHalo.raycast = () => {};
+    tree.add(starHalo);
+
+    // Wrapped Gift Boxes with 3D Satin Ribbon Bows Clustered Around Trunk
+    function gift(x, z, w, h, d, ry, col, rib) {
+      const g = G(null, x, 0.045, z, ry, tree);
+      const ribMat = M(rib, { roughness: 0.38, metalness: 0.22 });
+      mk(B(w, h, d), M(col, { roughness: 0.65 }), 0, h / 2, 0, g, 22);
+      mk(B(w + 0.010, h + 0.008, 0.032), ribMat, 0, h / 2, 0, g, null);
+      mk(B(0.032, h + 0.008, d + 0.010), ribMat, 0, h / 2, 0, g, null);
+      // 3D double ribbon bow loops on top!
+      [-1, 1].forEach(dir => {
+        const loop = new THREE.Mesh(new THREE.TorusGeometry(0.028, 0.008, 8, 14), ribMat);
+        loop.position.set(dir * 0.024, h + 0.020, 0);
+        loop.rotation.z = dir * 0.45;
+        loop.scale.set(1.2, 0.85, 0.8);
+        g.add(loop);
+      });
+    }
+    gift(-0.24, 0.36, 0.22, 0.17, 0.22, 0.22, 0xd43b34, 0xf2c350);
+    gift(0.28, 0.34, 0.21, 0.16, 0.21, -0.25, 0xe2af48, 0xc8372d);
+    gift(0.05, 0.44, 0.17, 0.13, 0.17, 0.12, 0x3c78bc, 0xf2c350);
+    gift(-0.34, 0.12, 0.19, 0.18, 0.19, 0.42, 0x2f598f, 0xd94136);
+
+    // Warm golden ambient light from fairy bulbs
+    const treeGlow = new THREE.PointLight(0xffd9a0, 0.52, 2.8);
+    treeGlow.position.set(-1.85, 1.55, -1.08);
+    scene.add(treeGlow);
 
     // ===== 4. INTERACTIVE DESK STATIONS =====
 
@@ -1327,10 +1829,10 @@
       g.lineWidth = 2;
       g.beginPath(); g.moveTo(185, 0); g.lineTo(185, h); g.stroke();
 
-      g.fillStyle = '#55693d';
+      g.fillStyle = '#4f739d';
       g.fillRect(24, 32, 92, 16);
       [82, 118, 154, 190, 226].forEach((sy, idx) => {
-        g.fillStyle = idx === 0 ? '#dce4d0' : '#e2ddd0';
+        g.fillStyle = idx === 0 ? '#dbe6f2' : '#e2ddd0';
         g.fillRect(20, sy, 142, 24);
       });
 
@@ -1360,7 +1862,7 @@
         g.fillText(sub, cx + 16, cy + 58);
         g.fillStyle = '#e7e4d8';
         g.fillRect(cx + 16, cy + 84, cw - 32, 12);
-        g.fillStyle = '#738c52';
+        g.fillStyle = '#86aad1';
         g.fillRect(cx + 16, cy + 84, (cw - 32) * pct, 12);
       });
 
@@ -1369,7 +1871,7 @@
       g.strokeStyle = '#dcd6c6';
       g.strokeRect(222, 258, 692, 236);
 
-      g.strokeStyle = '#6b844b';
+      g.strokeStyle = '#6f93bb';
       g.lineWidth = 4;
       g.beginPath();
       g.moveTo(256, 428);
@@ -1414,7 +1916,7 @@
             }
             continue;
           }
-          g.fillStyle = (r === 0 && c === 0) ? '#d9822b' : (r === 2 && c === 14) ? '#637847' : '#f5f2e9';
+          g.fillStyle = (r === 0 && c === 0) ? '#d9822b' : (r === 2 && c === 14) ? '#5b7fa6' : '#f5f2e9';
           g.fillRect(pad + c * kw + 2, pad + r * kh + 2, kw - 4, kh - 4);
           g.strokeStyle = '#6c685d';
           g.lineWidth = 1.5;
@@ -1438,10 +1940,10 @@
     mk(B(0.022, 0.24, 0.34), boxWood, 0.25, 0.12, 0, fp, 20);
 
     const folderPalette = [
-      { col: '#95ad78', hex: 0x95ad78 }, // 01 · Sage green
-      { col: '#8aa9cc', hex: 0x8aa9cc }, // 02 · Dusty blue
-      { col: '#a49ec9', hex: 0xa49ec9 }, // 03 · Soft lavender
-      { col: '#d89375', hex: 0xd89375 }  // 04 · Warm terracotta
+      { col: '#9fd0c2', hex: 0x9fd0c2 }, // 01 · Mint
+      { col: '#f0cf8a', hex: 0xf0cf8a }, // 02 · Butter
+      { col: '#b3a9d9', hex: 0xb3a9d9 }, // 03 · Lavender
+      { col: '#e8a08a', hex: 0xe8a08a }  // 04 · Coral
     ];
     const folders = folderPalette.map(({ col, hex }, i) => {
       const fg = new THREE.Group();
@@ -1492,7 +1994,7 @@
 
     // --- C. FRONT-LEFT DESK: STACKED NOTEBOOKS & LEATHER JOURNAL (Blog) ---
     const nb = G('blog', -0.78, 0.965, -0.84, 0.05);
-    mk(B(0.28, 0.036, 0.36), M(0x5f6d46), -0.22, 0.018, -0.04, nb, 20);
+    mk(B(0.28, 0.036, 0.36), M(0x4f6f94), -0.22, 0.018, -0.04, nb, 20);
     mk(B(0.26, 0.028, 0.34), M(0xf5efe0), -0.21, 0.018, -0.04, nb, 20);
     const topPad = mk(B(0.25, 0.030, 0.32), M(0xd9ba79), -0.21, 0.050, -0.03, nb, 20);
     topPad.rotation.y = -0.08;
@@ -1513,8 +2015,8 @@
 
     const fallbackPortrait = tex(256, 320, (g, w, h) => {
       const bg = g.createLinearGradient(0, 0, 0, h);
-      bg.addColorStop(0, '#7ea06e');
-      bg.addColorStop(1, '#4b6642');
+      bg.addColorStop(0, '#8fb0d4');
+      bg.addColorStop(1, '#4f6f94');
       g.fillStyle = bg;
       g.fillRect(0, 0, w, h);
       g.strokeStyle = '#f4efe2';
@@ -1532,17 +2034,199 @@
       photoPlane.material.needsUpdate = true;
     });
 
-    // --- E. ARTICULATED BRASS DESK LAMP ---
-    const lamp = G('lamp', 0.82, 0.965, -1.62, -0.35);
-    const brass = M(0xc89949, { metalness: 0.25, roughness: 0.55 });
-    mk(C(0.105, 0.115, 0.028, 20), brass, 0, 0.014, 0, lamp, 28);
-    mk(C(0.015, 0.015, 0.46, 10), brass, 0.03, 0.24, 0, lamp, 30);
-    const upperArm = mk(C(0.014, 0.014, 0.36, 10), brass, -0.08, 0.54, 0, lamp, 30);
-    upperArm.rotation.z = 0.68;
-    const shadeMat = M(0xdcb056, { emissive: 0x6a4810, side: THREE.DoubleSide });
+    // --- E. CELADON CRACKLE CERAMIC URN LAMP WITH BELL LINEN SHADE ---
+    const lamp = G('lamp', 0.84, 0.965, -1.60, 0);
+
+    // 1. Stepped dark antique bronze base
+    const bronzeBaseMat = M(0x4a2e1b, { roughness: 0.28, metalness: 0.72 });
+    const copperCapMat = M(0x9c5e35, { roughness: 0.26, metalness: 0.72 });
+    const basePts = [
+      new THREE.Vector2(0.0, 0.0),
+      new THREE.Vector2(0.094, 0.0),
+      new THREE.Vector2(0.094, 0.011),
+      new THREE.Vector2(0.084, 0.019),
+      new THREE.Vector2(0.079, 0.028),
+      new THREE.Vector2(0.066, 0.036)
+    ];
+    mk(new THREE.LatheGeometry(basePts, 28), bronzeBaseMat, 0, 0, 0, lamp, null);
+
+    // 2. Curvy celadon-green crackle-glaze ceramic ginger-jar body
+    const crackleTex = tex(256, 256, (g, w, h) => {
+      const grd = g.createLinearGradient(0, 0, 0, h);
+      grd.addColorStop(0.0, '#6a8688');
+      grd.addColorStop(0.55, '#597476');
+      grd.addColorStop(1.0, '#476062');
+      g.fillStyle = grd;
+      g.fillRect(0, 0, w, h);
+
+      // Fine organic ceramic crackle network (crazing glaze)
+      let cs = 37;
+      const cr = () => ((cs = (cs * 16807) % 2147483647) / 2147483647);
+      const pts = [];
+      const cols = 14, rows = 14;
+      for (let ry = 0; ry <= rows; ry++) {
+        for (let rx = 0; rx <= cols; rx++) {
+          pts.push([
+            ((rx + (cr() - 0.5) * 0.75) / cols) * w,
+            ((ry + (cr() - 0.5) * 0.75) / rows) * h
+          ]);
+        }
+      }
+      g.strokeStyle = 'rgba(26, 36, 38, 0.52)';
+      g.lineWidth = 1.05;
+      const st = cols + 1;
+      for (let ry = 0; ry < rows; ry++) {
+        for (let rx = 0; rx < cols; rx++) {
+          const idx = ry * st + rx;
+          const [x0, y0] = pts[idx];
+          const [x1, y1] = pts[idx + 1];
+          const [x2, y2] = pts[idx + st];
+          g.beginPath();
+          g.moveTo(x0, y0); g.lineTo(x1, y1);
+          g.moveTo(x0, y0); g.lineTo(x2, y2);
+          if ((rx + ry) % 2 === 0) {
+            const [x3, y3] = pts[idx + st + 1];
+            g.moveTo(x0, y0); g.lineTo(x3, y3);
+          }
+          g.stroke();
+        }
+      }
+    });
+    crackleTex.wrapS = crackleTex.wrapT = THREE.RepeatWrapping;
+    crackleTex.repeat.set(2, 1);
+
+    const urnPts = [
+      new THREE.Vector2(0.065, 0.034),
+      new THREE.Vector2(0.060, 0.068),
+      new THREE.Vector2(0.064, 0.105),
+      new THREE.Vector2(0.078, 0.145),
+      new THREE.Vector2(0.098, 0.185),
+      new THREE.Vector2(0.110, 0.218),
+      new THREE.Vector2(0.105, 0.246),
+      new THREE.Vector2(0.086, 0.266),
+      new THREE.Vector2(0.064, 0.278)
+    ];
+    const ceramicMat = new THREE.MeshStandardMaterial({
+      map: crackleTex,
+      roughness: 0.16,
+      metalness: 0.08
+    });
+    mk(new THREE.LatheGeometry(urnPts, 32), ceramicMat, 0, 0, 0, lamp, null);
+
+    // 3. Stepped copper-bronze neck cap, socket stem & inner warm bulb
+    const neckPts = [
+      new THREE.Vector2(0.066, 0.276),
+      new THREE.Vector2(0.070, 0.283),
+      new THREE.Vector2(0.056, 0.295),
+      new THREE.Vector2(0.030, 0.301),
+      new THREE.Vector2(0.024, 0.316),
+      new THREE.Vector2(0.013, 0.318),
+      new THREE.Vector2(0.013, 0.375)
+    ];
+    mk(new THREE.LatheGeometry(neckPts, 24), copperCapMat, 0, 0, 0, lamp, null);
+
+    const lampBulbMat = new THREE.MeshBasicMaterial({ color: 0xfff3c8 });
+    const lampBulb = new THREE.Mesh(new THREE.SphereGeometry(0.032, 14, 12), lampBulbMat);
+    lampBulb.position.set(0, 0.41, 0);
+    lamp.add(lampBulb);
+
+    // 4. Flared concave bell linen lampshade with 8 vertical piping ribs & rolled rims
+    const SHADE_PANELS = 8;
+    const shadeDiffTex = tex(512, 256, (g, w, h) => {
+      g.fillStyle = '#eadfce';
+      g.fillRect(0, 0, w, h);
+      // Subtle woven linen slub texture
+      for (let y = 0; y < h; y += 3) {
+        g.fillStyle = y % 6 === 0 ? 'rgba(130,115,95,0.08)' : 'rgba(255,252,245,0.08)';
+        g.fillRect(0, y, w, 1);
+      }
+      for (let x = 0; x < w; x += 4) {
+        g.fillStyle = 'rgba(120,105,88,0.05)';
+        g.fillRect(x, 0, 1, h);
+      }
+      // Vertical taupe fabric piping seams
+      const pw = w / SHADE_PANELS;
+      for (let k = 0; k <= SHADE_PANELS; k++) {
+        const px = k * pw;
+        g.fillStyle = '#9a9286';
+        g.fillRect(px - 3, 0, 6, h);
+        g.fillStyle = 'rgba(60,54,46,0.28)';
+        g.fillRect(px - 4, 0, 1, h);
+        g.fillRect(px + 3, 0, 1, h);
+      }
+    });
+    shadeDiffTex.wrapS = THREE.RepeatWrapping;
+
+    const shadeGlowTex = tex(512, 256, (g, w, h) => {
+      // Warm translucent bulb glow brightest at mid-height, silhouetted at piping ribs
+      const vGrd = g.createLinearGradient(0, 0, 0, h);
+      vGrd.addColorStop(0.0, '#cfa05c');
+      vGrd.addColorStop(0.45, '#fff0c8');
+      vGrd.addColorStop(0.85, '#ffe2a2');
+      vGrd.addColorStop(1.0, '#c89854');
+      g.fillStyle = vGrd;
+      g.fillRect(0, 0, w, h);
+
+      const pw = w / SHADE_PANELS;
+      for (let k = 0; k <= SHADE_PANELS; k++) {
+        const px = k * pw;
+        g.fillStyle = '#3d352c';
+        g.fillRect(px - 3.5, 0, 7, h);
+      }
+    });
+    shadeGlowTex.wrapS = THREE.RepeatWrapping;
+
+    const shadeMat = new THREE.MeshStandardMaterial({
+      map: shadeDiffTex,
+      emissive: new THREE.Color(0xffd68a),
+      emissiveMap: shadeGlowTex,
+      emissiveIntensity: 0.85,
+      roughness: 0.88,
+      metalness: 0.0,
+      side: THREE.DoubleSide
+    });
     shadeMat.userData.keep = true;
-    const shade = mk(new THREE.ConeGeometry(0.115, 0.17, 18, 1, true), shadeMat, -0.21, 0.57, 0, lamp, 28);
-    shade.rotation.z = 0.22;
+
+    const bellCurvePts = [
+      new THREE.Vector2(0.198, 0.318),
+      new THREE.Vector2(0.172, 0.355),
+      new THREE.Vector2(0.150, 0.400),
+      new THREE.Vector2(0.134, 0.452),
+      new THREE.Vector2(0.123, 0.510),
+      new THREE.Vector2(0.116, 0.572)
+    ];
+    mk(new THREE.LatheGeometry(bellCurvePts, 40), shadeMat, 0, 0, 0, lamp, null);
+
+    // Top & bottom rolled oatmeal-taupe fabric trim rings
+    const trimRingMat = M(0xa69e92, { roughness: 0.85 });
+    const botRim = new THREE.Mesh(new THREE.TorusGeometry(0.198, 0.0065, 10, 40), trimRingMat);
+    botRim.rotation.x = Math.PI / 2;
+    botRim.position.y = 0.318;
+    lamp.add(botRim);
+
+    const topRim = new THREE.Mesh(new THREE.TorusGeometry(0.116, 0.0055, 10, 36), trimRingMat);
+    topRim.rotation.x = Math.PI / 2;
+    topRim.position.y = 0.572;
+    lamp.add(topRim);
+
+    // Warm light pool cast onto desktop around ceramic base
+    const lampPoolMat = new THREE.MeshBasicMaterial({
+      map: tex(128, 128, (g, w, h) => {
+        const grd = g.createRadialGradient(w / 2, h / 2, 10, w / 2, h / 2, w / 2);
+        grd.addColorStop(0.0, 'rgba(255, 224, 155, 0.38)');
+        grd.addColorStop(0.6, 'rgba(255, 210, 130, 0.16)');
+        grd.addColorStop(1.0, 'rgba(255, 210, 130, 0)');
+        g.fillStyle = grd;
+        g.fillRect(0, 0, w, h);
+      }),
+      transparent: true,
+      depthWrite: false
+    });
+    const lampPool = new THREE.Mesh(new THREE.PlaneGeometry(0.66, 0.66), lampPoolMat);
+    lampPool.rotation.x = -Math.PI / 2;
+    lampPool.position.y = 0.003;
+    lampPool.raycast = () => {};
+    lamp.add(lampPool);
 
     // --- F. STUDIO HEADPHONES & TERRACOTTA COFFEE MUG ---
     const hp = G('music', 0.54, 0.965, -1.16, 0.28);
@@ -1597,6 +2281,41 @@
     const envTop = plane(0.346, 0.216, envTex, 0, 0.013, 0, ev, false);
     envTop.rotation.x = -Math.PI / 2;
 
+    // Contact blob shadows on desk and floor
+    const blobTex = tex(128, 128, (g, w, h) => {
+      const r = g.createRadialGradient(w / 2, h / 2, 4, w / 2, h / 2, w / 2);
+      r.addColorStop(0, 'rgba(48,36,18,0.55)');
+      r.addColorStop(0.55, 'rgba(48,36,18,0.22)');
+      r.addColorStop(1, 'rgba(48,36,18,0)');
+      g.fillStyle = r; g.fillRect(0, 0, w, h);
+    });
+    function blob(w, d, x, y, z, op = 1, rot = 0) {
+      const m = new THREE.Mesh(
+        new THREE.PlaneGeometry(w, d),
+        new THREE.MeshBasicMaterial({
+          map: blobTex, transparent: true, opacity: op, depthWrite: false,
+          polygonOffset: true, polygonOffsetFactor: -2
+        })
+      );
+      m.rotation.x = -Math.PI / 2; m.rotation.z = rot;
+      m.position.set(x, y, z);
+      m.raycast = () => {};
+      scene.add(m);
+    }
+    // Trên mặt bàn (y = 0.967)
+    blob(0.62, 0.46, -0.14, 0.967, -1.62);          // đế màn hình
+    blob(0.80, 0.30, -0.14, 0.967, -0.90, 0.6);     // bàn phím
+    blob(0.74, 0.56, -0.88, 0.967, -1.42, 0.9);     // hộp folder
+    blob(0.62, 0.52, -0.95, 0.967, -0.85, 0.8);     // sổ tay
+    blob(0.34, 0.34, 0.84, 0.967, -1.18, 0.9);      // cốc
+    blob(0.40, 0.34, 0.54, 0.967, -1.16, 0.7);      // tai nghe
+    blob(0.32, 0.32, 0.84, 0.967, -1.60, 0.95);     // đèn gốm
+    blob(0.50, 0.38, 0.62, 0.967, -0.82, 0.6);      // phong bì
+    // Trên sàn (y = 0.004)
+    blob(1.65, 1.65, -1.85, 0.004, -1.72, 1.0);     // thảm tuyết & tán cây thông
+    blob(1.20, 1.45, 1.68, 0.004, -1.22, 1.0);      // tủ
+    blob(2.9, 2.0, -0.10, 0.004, -1.23, 0.55);      // dưới gầm bàn
+
     // ===== 5. RIGHT OLIVE WALL: CORKBOARD (Experience) & GALLERY FRAMES (Awards) =====
     const cork = G('experience', 2.35, 2.22, -2.46);
     const frameOak = M(0xa97d4d);
@@ -1621,7 +2340,7 @@
         g.fillStyle = '#dfd9c8';
         g.fillRect(w / 2 - 22, 4, 44, 24);
         g.strokeRect(w / 2 - 22, 4, 44, 24);
-        g.fillStyle = '#6b7f4e';
+        g.fillStyle = '#7a9cc4';
         g.fillRect(16, 44, w - 32, 10);
         g.fillStyle = '#252b22';
         g.font = '700 22px Plus Jakarta Sans, sans-serif';
@@ -1681,7 +2400,7 @@
       g.font = '700 20px Plus Jakarta Sans, sans-serif';
       g.fillText('Certificate', w / 2, h / 2 - 12);
       g.font = '500 15px Plus Jakarta Sans, sans-serif';
-      g.fillStyle = '#55693d';
+      g.fillStyle = '#4f739d';
       g.fillText('Vibe Coding · TDTU', w / 2, h / 2 + 18);
     });
     const certPlane = plane(0.48, 0.68, awardTex, 0.40, 0.06, 0.028, aw, false);
@@ -1781,8 +2500,10 @@
       if (s === 'music') { toggleMusic(); return; }
       if (s === 'lamp') {
         lampOn = !lampOn;
-        lampLight.intensity = lampOn ? 0.60 : 0;
-        shadeMat.emissive.setHex(lampOn ? 0x6a4810 : 0x000000);
+        lampLight.intensity = lampOn ? 0.78 : 0;
+        shadeMat.emissiveIntensity = lampOn ? 0.85 : 0;
+        lampBulbMat.color.setHex(lampOn ? 0xfff3c8 : 0xc8c2b6);
+        lampPool.visible = lampOn;
         return;
       }
       if (s === 'projects' && idxOf(o) !== undefined) proj = idxOf(o);
@@ -1907,12 +2628,73 @@
         f.rotation.x += ((active ? 0.12 : 0) - f.rotation.x) * step;
       });
 
+      const dt = Math.min(0.05, carState.lastT ? (t - carState.lastT) * 0.001 : 0.016);
+      carState.lastT = t;
+
       if (!reduce) {
         const sec = t * 0.0014;
-        for (let i = 0; i < leaves.length; i++) {
-          const lf = leaves[i];
-          lf.piv.rotation.z = lf.baseZ + Math.sin(sec + lf.phase) * 0.02;
+        treeLights.forEach(({ m, halo, phase }) => {
+          const pulse = 0.5 + 0.5 * Math.sin(sec * 3.2 + phase);
+          m.scale.setScalar(0.85 + 0.35 * pulse);
+          halo.material.opacity = 0.38 + 0.52 * pulse;
+        });
+        star.rotation.y = Math.sin(sec) * 0.35;
+
+        // Live falling snow outside window
+        const sp = snowGeo.attributes.position.array;
+        const tSec = t * 0.001;
+        for (let i = 0; i < SNOW_COUNT; i++) {
+          const m = snowMeta[i];
+          let ny = sp[i * 3 + 1] - m.vy * dt;
+          if (ny < 1.22) {
+            ny = 4.38;
+            m.baseX = (Math.random() - 0.5) * 4.8 + winCx;
+          }
+          sp[i * 3 + 1] = ny;
+          sp[i * 3] = m.baseX + Math.sin(tSec * m.swayFreq + m.phase) * m.swayAmp;
         }
+        snowGeo.attributes.position.needsUpdate = true;
+
+        // Occasional passing vintage car along the snowy lane
+        if (!carState.active && t >= carState.nextAt) {
+          carState.active = true;
+          carState.dir = carState.tripIdx % 2 === 0 ? 1 : -1;
+          carState.x = carState.dir > 0 ? -3.15 : 3.05;
+          carState.speed = 0.76 + (carState.tripIdx % 3) * 0.09;
+          carBodyMat.color.setHex(carColors[carState.tripIdx % carColors.length]);
+          roofTree.visible = carState.tripIdx % 2 === 0;
+          outdoorCar.rotation.y = carState.dir > 0 ? 0 : Math.PI;
+          outdoorCar.position.z = carState.dir > 0 ? -3.11 : -3.25;
+          outdoorCar.visible = true;
+          carState.tripIdx++;
+        }
+
+        if (carState.active) {
+          carState.x += carState.dir * carState.speed * dt;
+          outdoorCar.position.x = carState.x;
+          // Gentle suspension bob & wheel spin
+          outdoorCar.position.y = 1.484 + Math.sin(t * 0.018) * 0.0025;
+          const spin = -carState.speed * dt / 0.048;
+          for (let w = 0; w < carWheels.length; w++) carWheels[w].rotation.z += spin;
+
+          // Trailing warm exhaust puffs in cold air
+          for (let i = 0; i < carPuffs.length; i++) {
+            const pf = carPuffs[i];
+            const cycle = ((t * 0.0018) + pf.offset) % 1;
+            pf.mesh.position.set(-0.31 - cycle * 0.22, 0.052 + cycle * 0.045, -0.055);
+            pf.mesh.scale.setScalar(0.65 + cycle * 1.15);
+            pf.mat.opacity = Math.sin(cycle * Math.PI) * 0.48;
+          }
+
+          if ((carState.dir > 0 && carState.x > 3.15) || (carState.dir < 0 && carState.x < -3.25)) {
+            carState.active = false;
+            outdoorCar.visible = false;
+            carState.nextAt = t + 9000 + Math.random() * 6000;
+          }
+        }
+      } else if (outdoorCar.visible) {
+        outdoorCar.visible = false;
+        carState.active = false;
       }
 
       renderer.render(scene, camera);
