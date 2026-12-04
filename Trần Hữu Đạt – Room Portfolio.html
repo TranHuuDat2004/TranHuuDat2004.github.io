@@ -672,7 +672,7 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
   <script>
     // ===== PORTFOLIO CONTENT =====
-    const SEC = ['projects', 'about', 'skills', 'experience', 'awards', 'blog', 'contact'];
+    const SEC = ['projects', 'about', 'skills', 'experience', 'awards', 'channel', 'blog', 'contact'];
     const NAME = {
       hero: 'Room',
       projects: 'Case studies',
@@ -680,8 +680,10 @@
       skills: 'Skills',
       experience: 'Experience',
       awards: 'Awards',
+      channel: 'Channel',
       blog: 'Blog',
       contact: 'Contact',
+      window: 'Window · Winter view',
       music: 'Headphones · Play music',
       lamp: 'Desk lamp · Toggle light'
     };
@@ -695,7 +697,9 @@
       blog:       { pos: [-0.78, 1.62, 0.55], look: [-0.76, 0.98, -0.88] },
       contact:    { pos: [0.58, 1.58, 0.52],  look: [0.60, 0.97, -0.85] },
       experience: { pos: [1.95, 2.25, 0.95],  look: [2.35, 2.22, -2.46] },
-      awards:     { pos: [1.95, 3.08, 1.05],  look: [2.35, 3.12, -2.46] }
+      awards:     { pos: [2.25, 3.16, 0.85],  look: [2.75, 3.22, -2.46] },
+      channel:    { pos: [1.75, 3.08, 0.78],  look: [2.09, 3.14, -2.46] },
+      window:     { pos: [-0.08, 2.08, 0.25], look: [-0.08, 1.88, -3.15] }
     };
 
     const PROJ = [
@@ -797,6 +801,28 @@
           <li>Personal Project Development</li>
           <li>Git Work Ready Certification</li>
         </ul>`,
+      channel: () => `
+        <div class="panel-top"><span class="kicker">Channel</span><button class="close-panel" data-a="close">Room ✕</button></div>
+        <h2>Sao Tinh Nghịch</h2>
+        <p>A Vietnamese Blue Archive fan channel dedicated to translated story series, short comics, and community guides — crafted from script adaptation to final edit.</p>
+        <h3>Channel series</h3>
+        <ul>
+          <li>Relationship &amp; event story series (Vietnamese-subtitled)</li>
+          <li>MomoTalk character shorts</li>
+          <li>Short comic stories ("mẫu truyện ngắn")</li>
+          <li>Game news, tier lists &amp; community Q&amp;A videos</li>
+        </ul>
+        <h3>Behind the scenes</h3>
+        <ul>
+          <li>Vietnamese script localization, proofreading &amp; timing</li>
+          <li>Motion graphics &amp; video editing (Remotion &amp; custom tooling)</li>
+          <li>Thumbnail design, release scheduling &amp; community management</li>
+        </ul>
+        <h3>Milestone</h3>
+        <p><strong>3,000+ subscribers</strong> · Growing a Vietnamese Blue Archive community through consistent story &amp; guide series.</p>
+        <div class="panel-links">
+          ${linkBtn('https://youtube.com/@saotinhnghich?sub_confirmation=1', 'Visit channel →', true)}
+        </div>`,
       blog: () => `
         <div class="panel-top"><span class="kicker">Notes &amp; Writing</span><button class="close-panel" data-a="close">Room ✕</button></div>
         <h2>Developer Notebook</h2>
@@ -817,6 +843,14 @@
           ${linkBtn('mailto:tranhuudat.cv@gmail.com', 'Email me ↗', true)}
           ${linkBtn('https://linkedin.com/in/tranhuudat2004', 'LinkedIn', false)}
           ${linkBtn('https://github.com/TranHuuDat2004', 'GitHub', false)}
+        </div>`,
+      window: () => `
+        <div class="panel-top"><span class="kicker">Outside View</span><button class="close-panel" data-a="close">Room ✕</button></div>
+        <h2>Winter Window</h2>
+        <p>Take a breather by the window — watch the snow drift down and vintage cars cruise along the quiet winter lane.</p>
+        <div class="panel-links">
+          <button class="btn-olive" data-a="car" type="button">Send a car →</button>
+          <button class="btn-paper" data-a="close" type="button">Back to room</button>
         </div>`
     };
 
@@ -1127,27 +1161,38 @@
     });
     plane(6.2, 4.05, skyTex, winCx, 2.68, -3.75, scene, false);
 
+    // Clickable invisible window glass pane so users can click the window to zoom outside
+    const winHit = new THREE.Mesh(
+      new THREE.PlaneGeometry(3.26, 2.70),
+      new THREE.MeshBasicMaterial({ transparent: true, opacity: 0, depthWrite: false })
+    );
+    winHit.position.set(winCx, 2.79, -2.52);
+    winHit.userData.sec = 'window';
+    scene.add(winHit);
+
     // ===== OUTDOOR WINTER LANE, PASSING VINTAGE CAR & LIVE FALLING SNOW =====
-    // 1. 3D snowy country road outside lower window panes (z = -3.18, y = 1.48)
+    // 1. 3D 2-lane snowy country road outside lower window panes (z = -3.28, y = 1.48)
     const outRoadGrp = new THREE.Group();
-    outRoadGrp.position.set(winCx, 1.48, -3.18);
+    outRoadGrp.position.set(winCx, 1.48, -3.28);
     scene.add(outRoadGrp);
 
     // Solid snowy embankment below road
-    const snowBankBase = new THREE.Mesh(B(6.2, 0.52, 0.56), M(0xe6eef8, { roughness: 0.95 }));
+    const snowBankBase = new THREE.Mesh(B(6.2, 0.52, 0.86), M(0xe6eef8, { roughness: 0.95 }));
     snowBankBase.position.set(0, -0.26, 0);
     outRoadGrp.add(snowBankBase);
 
-    const roadTex = tex(512, 128, (g, w, h) => {
+    const roadTex = tex(512, 160, (g, w, h) => {
       g.fillStyle = '#9aa9bc';
       g.fillRect(0, 0, w, h);
-      // Soft snowy tire tracks
+      // Soft snowy tire tracks on both lanes
       g.fillStyle = 'rgba(235, 242, 250, 0.28)';
-      g.fillRect(0, h * 0.20, w, 10);
-      g.fillRect(0, h * 0.72, w, 10);
-      // Dashed cream center lane line
-      g.fillStyle = 'rgba(250, 248, 240, 0.72)';
-      for (let x = 8; x < w; x += 42) g.fillRect(x, h / 2 - 2, 22, 4);
+      g.fillRect(0, h * 0.16, w, 10);
+      g.fillRect(0, h * 0.34, w, 10);
+      g.fillRect(0, h * 0.62, w, 10);
+      g.fillRect(0, h * 0.80, w, 10);
+      // Dashed cream center median line
+      g.fillStyle = 'rgba(250, 248, 240, 0.80)';
+      for (let x = 8; x < w; x += 42) g.fillRect(x, h / 2 - 2.5, 22, 5);
       // Fluffy snow edges
       g.fillStyle = '#f4f8fd';
       g.fillRect(0, 0, w, 12);
@@ -1156,7 +1201,7 @@
     roadTex.wrapS = THREE.RepeatWrapping;
     roadTex.repeat.set(4, 1);
     const roadMesh = new THREE.Mesh(
-      new THREE.PlaneGeometry(6.2, 0.36),
+      new THREE.PlaneGeometry(6.2, 0.62),
       new THREE.MeshBasicMaterial({ map: roadTex })
     );
     roadMesh.rotation.x = -Math.PI / 2;
@@ -1164,7 +1209,7 @@
     outRoadGrp.add(roadMesh);
 
     // Soft snow curbs & tiny snow-capped wooden fence posts along back edge
-    [-0.19, 0.19].forEach(rz => {
+    [-0.33, 0.33].forEach(rz => {
       const curb = new THREE.Mesh(B(6.2, 0.028, 0.06), M(0xf5f8fd, { roughness: 0.95 }));
       curb.position.set(0, 0.014, rz);
       addInk(curb, 25, true);
@@ -1172,23 +1217,16 @@
     });
     [-1.45, -0.72, 0.0, 0.72, 1.45].forEach(fx => {
       const post = new THREE.Mesh(B(0.032, 0.14, 0.032), M(0x7c5c43));
-      post.position.set(fx, 0.07, -0.21);
+      post.position.set(fx, 0.07, -0.35);
       addInk(post, 22, true);
       outRoadGrp.add(post);
       const cap = new THREE.Mesh(B(0.04, 0.022, 0.04), M(0xf7faff));
-      cap.position.set(fx, 0.148, -0.21);
+      cap.position.set(fx, 0.148, -0.35);
       outRoadGrp.add(cap);
     });
 
-    // 2. Illustrated 3D Vintage Winter Car (cruises past occasionally!)
-    const outdoorCar = new THREE.Group();
-    outdoorCar.position.set(-3.4, 1.484, -3.12);
-    scene.add(outdoorCar);
-
+    // 2. Illustrated 3D Vintage Winter Cars (2 opposite lanes with livelier traffic!)
     const carColors = [0xd96857, 0xe5b54f, 0x5d968a, 0x678cb8];
-    const carBodyMat = M(carColors[0], { roughness: 0.65 });
-
-    // Sculpted vintage station-wagon / hatchback profile (+X = forward)
     const carChassisShape = new THREE.Shape();
     carChassisShape.moveTo(-0.27, 0.038);
     carChassisShape.lineTo(0.27, 0.038);
@@ -1205,38 +1243,17 @@
     carChassisShape.quadraticCurveTo(-0.29, 0.038, -0.27, 0.038);
     const carGeo = new THREE.ExtrudeGeometry(carChassisShape, { depth: 0.22, bevelEnabled: true, bevelThickness: 0.012, bevelSize: 0.01, bevelSegments: 2 });
     carGeo.translate(0, 0, -0.11);
-    const carBodyMesh = new THREE.Mesh(carGeo, carBodyMat);
-    addInk(carBodyMesh, 26);
-    outdoorCar.add(carBodyMesh);
 
-    // Tinted winter-sky cabin windows (front + rear side panes)
+    const sideWinShape = new THREE.Shape();
+    sideWinShape.moveTo(-0.19, 0.142);
+    sideWinShape.lineTo(0.145, 0.142);
+    sideWinShape.lineTo(0.09, 0.210);
+    sideWinShape.lineTo(-0.165, 0.210);
+    sideWinShape.closePath();
+    const sideWinGeo = new THREE.ShapeGeometry(sideWinShape);
+
     const winGlassMat = new THREE.MeshBasicMaterial({ color: 0xd8eaf8 });
-    [-0.117, 0.117].forEach(wz => {
-      const sideWinShape = new THREE.Shape();
-      sideWinShape.moveTo(-0.19, 0.142);
-      sideWinShape.lineTo(0.145, 0.142);
-      sideWinShape.lineTo(0.09, 0.210);
-      sideWinShape.lineTo(-0.165, 0.210);
-      sideWinShape.closePath();
-      const wg = new THREE.Mesh(new THREE.ShapeGeometry(sideWinShape), winGlassMat);
-      wg.position.z = wz;
-      if (wz < 0) wg.rotation.y = Math.PI;
-      outdoorCar.add(wg);
-    });
-    // B-pillar divider
-    const pillar = new THREE.Mesh(B(0.018, 0.072, 0.238), carBodyMat);
-    pillar.position.set(-0.02, 0.176, 0);
-    outdoorCar.add(pillar);
-
-    // Chrome bumpers, warm headlights + soft beam cones, and ruby taillights
     const bumperMat = M(0xe8edf4, { roughness: 0.35, metalness: 0.4 });
-    const fBumper = new THREE.Mesh(B(0.024, 0.022, 0.23), bumperMat);
-    fBumper.position.set(0.298, 0.052, 0);
-    outdoorCar.add(fBumper);
-    const rBumper = new THREE.Mesh(B(0.024, 0.022, 0.23), bumperMat);
-    rBumper.position.set(-0.294, 0.052, 0);
-    outdoorCar.add(rBumper);
-
     const headMat = new THREE.MeshBasicMaterial({ color: 0xfff3b8 });
     const tailMat = new THREE.MeshBasicMaterial({ color: 0xe0483e });
     const beamMat = new THREE.MeshBasicMaterial({
@@ -1247,82 +1264,107 @@
       depthWrite: false,
       blending: THREE.AdditiveBlending
     });
-    [-0.072, 0.072].forEach(lz => {
-      const hl = new THREE.Mesh(new THREE.SphereGeometry(0.018, 10, 8), headMat);
-      hl.position.set(0.295, 0.092, lz);
-      outdoorCar.add(hl);
-
-      const beam = new THREE.Mesh(new THREE.ConeGeometry(0.085, 0.38, 12, 1, true), beamMat);
-      beam.rotation.z = Math.PI / 2;
-      beam.position.set(0.49, 0.082, lz);
-      outdoorCar.add(beam);
-
-      const tl = new THREE.Mesh(B(0.012, 0.024, 0.032), tailMat);
-      tl.position.set(-0.292, 0.092, lz);
-      outdoorCar.add(tl);
-    });
-
-    // Optional roof-rack mini Christmas tree (strapped horizontally on alternating trips!)
-    const roofTree = new THREE.Group();
-    roofTree.position.set(-0.04, 0.242, 0);
-    outdoorCar.add(roofTree);
-    const rackBar1 = new THREE.Mesh(B(0.014, 0.014, 0.20), bumperMat);
-    rackBar1.position.set(-0.08, -0.006, 0);
-    const rackBar2 = rackBar1.clone();
-    rackBar2.position.x = 0.06;
-    roofTree.add(rackBar1, rackBar2);
-    const miniPineMat = M(0x3d7538);
-    const miniCone1 = new THREE.Mesh(new THREE.ConeGeometry(0.055, 0.15, 10), miniPineMat);
-    miniCone1.rotation.z = Math.PI / 2;
-    miniCone1.position.set(-0.02, 0.032, 0);
-    const miniCone2 = new THREE.Mesh(new THREE.ConeGeometry(0.044, 0.13, 10), miniPineMat);
-    miniCone2.rotation.z = Math.PI / 2;
-    miniCone2.position.set(-0.08, 0.032, 0);
-    const miniTrunk = new THREE.Mesh(C(0.012, 0.012, 0.06, 8), M(0x6e472b));
-    miniTrunk.rotation.z = Math.PI / 2;
-    miniTrunk.position.set(0.065, 0.032, 0);
-    roofTree.add(miniCone1, miniCone2, miniTrunk);
-
-    // 4 spinning wheels with dark tires & cream vintage hubcaps
     const tireMat = M(0x272c34, { roughness: 0.85 });
     const hubMat = M(0xedf1f7, { roughness: 0.5 });
     const wheelGeo = C(0.048, 0.048, 0.034, 16);
     wheelGeo.rotateX(Math.PI / 2);
     const hubGeo = C(0.026, 0.026, 0.038, 12);
     hubGeo.rotateX(Math.PI / 2);
-    const carWheels = [];
-    [[-0.175, -0.108], [0.175, -0.108], [-0.175, 0.108], [0.175, 0.108]].forEach(([wx, wz]) => {
-      const wg = new THREE.Group();
-      wg.position.set(wx, 0.048, wz);
-      const tire = new THREE.Mesh(wheelGeo, tireMat);
-      addInk(tire, 35, true);
-      wg.add(tire);
-      wg.add(new THREE.Mesh(hubGeo, hubMat));
-      outdoorCar.add(wg);
-      carWheels.push(wg);
-    });
-
-    // Gentle white exhaust vapor puffs behind tailpipe
     const puffGeo = new THREE.SphereGeometry(0.022, 8, 6);
-    const carPuffs = [0, 1, 2].map(i => {
-      const pm = new THREE.MeshBasicMaterial({ color: 0xf6f9ff, transparent: true, opacity: 0.0, depthWrite: false });
-      const p = new THREE.Mesh(puffGeo, pm);
-      p.position.set(-0.34 - i * 0.06, 0.055, -0.06);
-      outdoorCar.add(p);
-      return { mesh: p, mat: pm, offset: i / 3 };
-    });
+    const miniPineMat = M(0x3d7538);
 
-    // Car scheduling state: first pass soon (2.4s), then occasional passes every 9–15s!
-    const carState = {
-      active: false,
-      nextAt: 2400,
-      dir: 1,
-      x: -3.4,
-      speed: 0.82,
-      tripIdx: 0,
-      lastT: 0
-    };
-    outdoorCar.visible = false;
+    function createWinterCar(laneDir, laneZ, startDelay, colorOffset) {
+      const grp = new THREE.Group();
+      grp.position.set(laneDir > 0 ? -3.15 : 3.05, 1.484, laneZ);
+      grp.rotation.y = laneDir > 0 ? 0 : Math.PI;
+      grp.visible = false;
+      scene.add(grp);
+
+      const bodyMat = M(carColors[colorOffset % carColors.length], { roughness: 0.65 });
+      const bodyMesh = new THREE.Mesh(carGeo, bodyMat);
+      addInk(bodyMesh, 26);
+      grp.add(bodyMesh);
+
+      [-0.117, 0.117].forEach(wz => {
+        const wg = new THREE.Mesh(sideWinGeo, winGlassMat);
+        wg.position.z = wz;
+        if (wz < 0) wg.rotation.y = Math.PI;
+        grp.add(wg);
+      });
+      const pillar = new THREE.Mesh(B(0.018, 0.072, 0.238), bodyMat);
+      pillar.position.set(-0.02, 0.176, 0);
+      grp.add(pillar);
+
+      const fBumper = new THREE.Mesh(B(0.024, 0.022, 0.23), bumperMat);
+      fBumper.position.set(0.298, 0.052, 0);
+      const rBumper = new THREE.Mesh(B(0.024, 0.022, 0.23), bumperMat);
+      rBumper.position.set(-0.294, 0.052, 0);
+      grp.add(fBumper, rBumper);
+
+      [-0.072, 0.072].forEach(lz => {
+        const hl = new THREE.Mesh(new THREE.SphereGeometry(0.018, 10, 8), headMat);
+        hl.position.set(0.295, 0.092, lz);
+        const beam = new THREE.Mesh(new THREE.ConeGeometry(0.085, 0.38, 12, 1, true), beamMat);
+        beam.rotation.z = Math.PI / 2;
+        beam.position.set(0.49, 0.082, lz);
+        const tl = new THREE.Mesh(B(0.012, 0.024, 0.032), tailMat);
+        tl.position.set(-0.292, 0.092, lz);
+        grp.add(hl, beam, tl);
+      });
+
+      const roofTree = new THREE.Group();
+      roofTree.position.set(-0.04, 0.242, 0);
+      grp.add(roofTree);
+      const rackBar1 = new THREE.Mesh(B(0.014, 0.014, 0.20), bumperMat);
+      rackBar1.position.set(-0.08, -0.006, 0);
+      const rackBar2 = rackBar1.clone();
+      rackBar2.position.x = 0.06;
+      const miniCone1 = new THREE.Mesh(new THREE.ConeGeometry(0.055, 0.15, 10), miniPineMat);
+      miniCone1.rotation.z = Math.PI / 2;
+      miniCone1.position.set(-0.02, 0.032, 0);
+      const miniCone2 = new THREE.Mesh(new THREE.ConeGeometry(0.044, 0.13, 10), miniPineMat);
+      miniCone2.rotation.z = Math.PI / 2;
+      miniCone2.position.set(-0.08, 0.032, 0);
+      const miniTrunk = new THREE.Mesh(C(0.012, 0.012, 0.06, 8), M(0x6e472b));
+      miniTrunk.rotation.z = Math.PI / 2;
+      miniTrunk.position.set(0.065, 0.032, 0);
+      roofTree.add(rackBar1, rackBar2, miniCone1, miniCone2, miniTrunk);
+
+      const wheels = [];
+      [[-0.175, -0.108], [0.175, -0.108], [-0.175, 0.108], [0.175, 0.108]].forEach(([wx, wz]) => {
+        const wg = new THREE.Group();
+        wg.position.set(wx, 0.048, wz);
+        const tire = new THREE.Mesh(wheelGeo, tireMat);
+        addInk(tire, 35, true);
+        wg.add(tire, new THREE.Mesh(hubGeo, hubMat));
+        grp.add(wg);
+        wheels.push(wg);
+      });
+
+      const puffs = [0, 1, 2].map(i => {
+        const pm = new THREE.MeshBasicMaterial({ color: 0xf6f9ff, transparent: true, opacity: 0.0, depthWrite: false });
+        const p = new THREE.Mesh(puffGeo, pm);
+        p.position.set(-0.34 - i * 0.06, 0.055, -0.06);
+        grp.add(p);
+        return { mesh: p, mat: pm, offset: i / 3 };
+      });
+
+      return {
+        grp, bodyMat, roofTree, wheels, puffs,
+        laneDir, laneZ,
+        active: false,
+        nextAt: startDelay,
+        x: laneDir > 0 ? -3.15 : 3.05,
+        speed: 0.85,
+        tripIdx: colorOffset
+      };
+    }
+
+    const cars = [
+      createWinterCar(1, -3.02, 1200, 0),
+      createWinterCar(-1, -3.34, 3800, 2)
+    ];
+    let lastCarT = 0;
 
     // 3. Live 3D Falling Snowflakes Outside Window (z = -2.62 .. -3.62)
     const SNOW_COUNT = 240;
@@ -2356,12 +2398,12 @@
       note.rotation.z = rot;
     });
 
-    // Gallery Wall Frames above corkboard (Awards: Livestream YouTube frame + Certificate)
-    const aw = G('awards', 2.35, 3.16, -2.46);
+    // Gallery Wall Frames above corkboard (Channel: YouTube Livestream frame + Awards: Certificate)
     const texLoader = new THREE.TextureLoader();
 
-    // Left Square Frame: White backing + YouTube logo + transparent livestream overlay frame
-    mk(B(0.42, 0.42, 0.014), M(0xffffff), -0.26, -0.02, 0.007, aw, null);
+    // Left Square Frame (Channel: Sao Tinh Nghịch): White backing + YouTube logo + transparent livestream overlay
+    const ytGroup = G('channel', 2.09, 3.14, -2.46);
+    mk(B(0.42, 0.42, 0.014), M(0xffffff), 0, 0, 0.007, ytGroup, null);
     const ytFallback = tex(200, 140, (g, w, h) => {
       g.fillStyle = '#ffffff'; g.fillRect(0, 0, w, h);
       g.fillStyle = '#ff0000';
@@ -2369,7 +2411,7 @@
       g.fillStyle = '#ffffff';
       g.beginPath(); g.moveTo(84, 48); g.lineTo(128, 70); g.lineTo(84, 92); g.closePath(); g.fill();
     });
-    const ytPlane = plane(0.24, 0.17, ytFallback, -0.26, -0.02, 0.017, aw, false);
+    const ytPlane = plane(0.24, 0.17, ytFallback, 0, 0, 0.017, ytGroup, false);
     texLoader.load('assets/youtube.jpg', loaded => {
       loaded.encoding = THREE.sRGBEncoding;
       ytPlane.material.map = loaded;
@@ -2378,15 +2420,16 @@
 
     const streamFrameMat = new THREE.MeshBasicMaterial({ transparent: true, alphaTest: 0.05 });
     const streamFrame = new THREE.Mesh(new THREE.PlaneGeometry(0.56, 0.56), streamFrameMat);
-    streamFrame.position.set(-0.26, -0.02, 0.024);
-    aw.add(streamFrame);
+    streamFrame.position.set(0, 0, 0.024);
+    ytGroup.add(streamFrame);
     texLoader.load('assets/khung-livestream-trong-suot.png', loaded => {
       loaded.encoding = THREE.sRGBEncoding;
       streamFrameMat.map = loaded;
       streamFrameMat.needsUpdate = true;
     });
 
-    // Right Vertical Frame: Larger Certificate frame (0.62 x 0.88)
+    // Right Vertical Frame (Awards): Larger Certificate frame (0.62 x 0.88)
+    const aw = G('awards', 2.35, 3.16, -2.46);
     mk(B(0.62, 0.88, 0.044), M(0x3a352f), 0.40, 0.06, 0, aw, 20);
     mk(B(0.54, 0.80, 0.006), M(0xede8da), 0.40, 0.06, 0.022, aw, null);
     const awardTex = tex(240, 340, (g, w, h) => {
@@ -2525,6 +2568,10 @@
       const a = btn.dataset.a;
       if (a === 'prev') { proj = (proj - 1 + PROJ.length) % PROJ.length; renderPanel(); }
       if (a === 'next') { proj = (proj + 1) % PROJ.length; renderPanel(); }
+      if (a === 'car') {
+        const idle = cars.find(c => !c.active);
+        if (idle) idle.nextAt = 0;
+      }
       if (a === 'close') go('hero');
     });
 
@@ -2628,8 +2675,8 @@
         f.rotation.x += ((active ? 0.12 : 0) - f.rotation.x) * step;
       });
 
-      const dt = Math.min(0.05, carState.lastT ? (t - carState.lastT) * 0.001 : 0.016);
-      carState.lastT = t;
+      const dt = Math.min(0.05, lastCarT ? (t - lastCarT) * 0.001 : 0.016);
+      lastCarT = t;
 
       if (!reduce) {
         const sec = t * 0.0014;
@@ -2655,46 +2702,47 @@
         }
         snowGeo.attributes.position.needsUpdate = true;
 
-        // Occasional passing vintage car along the snowy lane
-        if (!carState.active && t >= carState.nextAt) {
-          carState.active = true;
-          carState.dir = carState.tripIdx % 2 === 0 ? 1 : -1;
-          carState.x = carState.dir > 0 ? -3.15 : 3.05;
-          carState.speed = 0.76 + (carState.tripIdx % 3) * 0.09;
-          carBodyMat.color.setHex(carColors[carState.tripIdx % carColors.length]);
-          roofTree.visible = carState.tripIdx % 2 === 0;
-          outdoorCar.rotation.y = carState.dir > 0 ? 0 : Math.PI;
-          outdoorCar.position.z = carState.dir > 0 ? -3.11 : -3.25;
-          outdoorCar.visible = true;
-          carState.tripIdx++;
-        }
-
-        if (carState.active) {
-          carState.x += carState.dir * carState.speed * dt;
-          outdoorCar.position.x = carState.x;
-          // Gentle suspension bob & wheel spin
-          outdoorCar.position.y = 1.484 + Math.sin(t * 0.018) * 0.0025;
-          const spin = -carState.speed * dt / 0.048;
-          for (let w = 0; w < carWheels.length; w++) carWheels[w].rotation.z += spin;
-
-          // Trailing warm exhaust puffs in cold air
-          for (let i = 0; i < carPuffs.length; i++) {
-            const pf = carPuffs[i];
-            const cycle = ((t * 0.0018) + pf.offset) % 1;
-            pf.mesh.position.set(-0.31 - cycle * 0.22, 0.052 + cycle * 0.045, -0.055);
-            pf.mesh.scale.setScalar(0.65 + cycle * 1.15);
-            pf.mat.opacity = Math.sin(cycle * Math.PI) * 0.48;
+        // Lively winter traffic on both lanes
+        for (let ci = 0; ci < cars.length; ci++) {
+          const c = cars[ci];
+          if (!c.active && t >= c.nextAt) {
+            c.active = true;
+            c.x = c.laneDir > 0 ? -3.15 : 3.05;
+            c.speed = 0.80 + (c.tripIdx % 3) * 0.12;
+            c.bodyMat.color.setHex(carColors[c.tripIdx % carColors.length]);
+            c.roofTree.visible = c.tripIdx % 2 === 0;
+            c.grp.visible = true;
+            c.tripIdx++;
           }
+          if (c.active) {
+            c.x += c.laneDir * c.speed * dt;
+            c.grp.position.x = c.x;
+            c.grp.position.y = 1.484 + Math.sin(t * 0.018 + ci) * 0.0025;
+            const spin = -c.speed * dt / 0.048;
+            for (let w = 0; w < c.wheels.length; w++) c.wheels[w].rotation.z += spin;
 
-          if ((carState.dir > 0 && carState.x > 3.15) || (carState.dir < 0 && carState.x < -3.25)) {
-            carState.active = false;
-            outdoorCar.visible = false;
-            carState.nextAt = t + 9000 + Math.random() * 6000;
+            for (let i = 0; i < c.puffs.length; i++) {
+              const pf = c.puffs[i];
+              const cycle = ((t * 0.0018) + pf.offset) % 1;
+              pf.mesh.position.set(-0.31 - cycle * 0.22, 0.052 + cycle * 0.045, -0.055);
+              pf.mesh.scale.setScalar(0.65 + cycle * 1.15);
+              pf.mat.opacity = Math.sin(cycle * Math.PI) * 0.48;
+            }
+
+            if ((c.laneDir > 0 && c.x > 3.15) || (c.laneDir < 0 && c.x < -3.25)) {
+              c.active = false;
+              c.grp.visible = false;
+              c.nextAt = t + 2200 + Math.random() * 2800;
+            }
           }
         }
-      } else if (outdoorCar.visible) {
-        outdoorCar.visible = false;
-        carState.active = false;
+      } else {
+        for (let ci = 0; ci < cars.length; ci++) {
+          if (cars[ci].grp.visible) {
+            cars[ci].grp.visible = false;
+            cars[ci].active = false;
+          }
+        }
       }
 
       renderer.render(scene, camera);
